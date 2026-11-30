@@ -7,7 +7,7 @@ tagline: "Cultura, pesquisa e arte."
 cor_primaria: "#173E9E"
 fontes_web: ["Bebas Neue", "Radio Canada Big"]
 data: 2026-11-30
-fonte_da_verdade: "Cores aprovadas pelo usuário em 2026-11-30 a partir do cruzamento arquivo do logo × PRODUCT_SPEC × card barca.cc × site do selo"
+fonte_da_verdade: "Cores aprovadas pelo usuário em 2026-11-05 a partir do cruzamento arquivo do logo × PRODUCT_SPEC × card barca.cc × site do selo"
 tags: [guia-de-marca, identidade-visual, barca]
 ---
 
@@ -38,7 +38,7 @@ Marca tipográfica entre dois filetes. Impresso das caixas em Pantone Reflex Blu
 
 ## 3. Tipografia de apoio
 - **Títulos**: Bebas Neue · **Texto**: Radio Canada Big
-- Fonte: levantamento do site oficial em 2026-11-30. Não substituem a marca — nunca redigite o logotipo com elas.
+- Fonte: levantamento do site oficial em 2026-11-05. Não substituem a marca — nunca redigite o logotipo com elas.
 - Capas e miolo seguem o projeto gráfico de cada livro (ver `PRODUCT_SPEC.md`).
 
 ## 4. Área de proteção e tamanho mínimo
@@ -66,4 +66,4 @@ Não distorcer · não recolorir fora da paleta · não girar · não aplicar so
 Auditoria da skill sem alertas relevantes.
 
 ---
-*Gerado em 2026-11-30 com a skill logo-design (kaankiziltug/logo-design-skill) a partir das marcas existentes — nenhuma marca foi redesenhada. Ver o [README](../README.md).*
+*Gerado em 2026-11-05 com a skill logo-design (kaankiziltug/logo-design-skill) a partir das marcas existentes; versões e fontes do logotipo validadas em 2026-11-30. Nenhuma marca foi redesenhada. Ver o [README](../README.md).*

@@ -7,7 +7,7 @@ tagline: "Livros para seu filho crescer na fé."
 cor_primaria: "#00AEEF"
 fontes_web: ["Averia Serif Libre", "Albert Sans"]
 data: 2026-11-30
-fonte_da_verdade: "Cores aprovadas pelo usuário em 2026-11-30 a partir do cruzamento arquivo do logo × PRODUCT_SPEC × card barca.cc × site do selo"
+fonte_da_verdade: "Cores aprovadas pelo usuário em 2026-11-05 a partir do cruzamento arquivo do logo × PRODUCT_SPEC × card barca.cc × site do selo"
 tags: [guia-de-marca, identidade-visual, clubinho-catolico]
 ---
 
@@ -41,7 +41,7 @@ Auréola sobre dois "C" entrelaçados com asas; versão empilhada com "clubinho 
 
 ## 3. Tipografia de apoio
 - **Títulos**: Averia Serif Libre · **Texto**: Albert Sans
-- Fonte: levantamento do site oficial em 2026-11-30. Não substituem a marca — nunca redigite o logotipo com elas.
+- Fonte: levantamento do site oficial em 2026-11-05. Não substituem a marca — nunca redigite o logotipo com elas.
 - Capas e miolo seguem o projeto gráfico de cada livro (ver `PRODUCT_SPEC.md`).
 
 ## 4. Área de proteção e tamanho mínimo
@@ -74,4 +74,4 @@ Não distorcer · não recolorir fora da paleta · não girar · não aplicar so
 Auditoria: 5 microformas (<1 px a 32 px) no desenho — sobras de vetorização; invisíveis no uso, limpar no .ai quando possível.
 
 ---
-*Gerado em 2026-11-30 com a skill logo-design (kaankiziltug/logo-design-skill) a partir das marcas existentes — nenhuma marca foi redesenhada. Ver o [README](../README.md).*
+*Gerado em 2026-11-05 com a skill logo-design (kaankiziltug/logo-design-skill) a partir das marcas existentes; versões e fontes do logotipo validadas em 2026-11-30. Nenhuma marca foi redesenhada. Ver o [README](../README.md).*

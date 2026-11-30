@@ -7,7 +7,7 @@ tagline: "Embarque no mundo da leitura."
 cor_primaria: "#0137A4"
 fontes_web: ["Lilita One", "Outfit"]
 data: 2026-11-30
-fonte_da_verdade: "Cores aprovadas pelo usuário em 2026-11-30 a partir do cruzamento arquivo do logo × PRODUCT_SPEC × card barca.cc × site do selo"
+fonte_da_verdade: "Cores aprovadas pelo usuário em 2026-11-05 a partir do cruzamento arquivo do logo × PRODUCT_SPEC × card barca.cc × site do selo"
 tags: [guia-de-marca, identidade-visual, barquinha]
 ---
 
@@ -41,7 +41,7 @@ Barco de papel facetado. Os vazados internos são furos reais: sobre fundo color
 
 ## 3. Tipografia de apoio
 - **Títulos**: Lilita One · **Texto**: Outfit
-- Fonte: levantamento do site oficial em 2026-11-30. Não substituem a marca — nunca redigite o logotipo com elas.
+- Fonte: levantamento do site oficial em 2026-11-05. Não substituem a marca — nunca redigite o logotipo com elas.
 - Capas e miolo seguem o projeto gráfico de cada livro (ver `PRODUCT_SPEC.md`).
 
 ## 4. Área de proteção e tamanho mínimo
@@ -76,4 +76,4 @@ Não distorcer · não recolorir fora da paleta · não girar · não aplicar so
 Auditoria: 9 arestas 0,3–3° fora do ângulo limpo — intencional nas facetas do barco.
 
 ---
-*Gerado em 2026-11-30 com a skill logo-design (kaankiziltug/logo-design-skill) a partir das marcas existentes — nenhuma marca foi redesenhada. Ver o [README](../README.md).*
+*Gerado em 2026-11-05 com a skill logo-design (kaankiziltug/logo-design-skill) a partir das marcas existentes; versões e fontes do logotipo validadas em 2026-11-30. Nenhuma marca foi redesenhada. Ver o [README](../README.md).*
