@@ -18,16 +18,16 @@ tags: [guia-de-marca, identidade-visual, psicologia]
 <img src="png/psicologia-simbolo-cor-512.png" width="220" alt="Clube de Psicologia">
 
 ## 1. A marca
-Selo circular com a flor-psi (ψ) ao centro. Os lockups horizontal e vertical foram refeitos em 2026-11-30 com as letras do próprio selo (os antigos usavam outra fonte). O texto do anel desaparece abaixo de 48 px: abaixo disso use a flor sozinha (`psicologia-simbolo-pequeno.svg`).
+Selo circular com a flor-psi (ψ) ao centro. A fonte da marca é a Forevs (OH no Type). Os lockups horizontal e vertical foram refeitos em 2026-11-30 com as letras do próprio selo, e o selo "MUNDUS MENTIS" foi refeito em Forevs Regular. O texto do anel desaparece abaixo de 48 px: abaixo disso use a flor sozinha (`psicologia-simbolo-pequeno.svg`).
 
 - **Versões aprovadas (validação 2026-11-30)**
   - **Oficial**: Selo "CLUBE · DE PSICOLOGIA" → `svg/psicologia-simbolo-cor.svg`
   - Variação: Flor + "CLUBE DE / PSICOLOGIA" horizontal (refeito com as letras do selo) → `svg/psicologia-horizontal-cor.svg`
   - Variação: Flor + "CLUBE DE / PSICOLOGIA" vertical (refeito com as letras do selo) → `svg/psicologia-vertical-cor.svg`
+  - Variação: Selo "CLUBE DE PSICOLOGIA · MUNDUS MENTIS" (refeito em Forevs Regular) → `svg/psicologia-mundus-cor.svg`
   - Variação: Flor-psi sem texto → `svg/psicologia-simbolo-pequeno-cor.svg`
-  - Pendente: Selo "MUNDUS MENTIS": aprovado só com a fonte do selo; faltam as letras M, N e T, que não existem no selo oficial.
 
-- **Fonte do logotipo**: glífica do selo (não identificada) — *a confirmar* (letras extraídas do selo oficial e usadas nos lockups; a Forevs dos lockups antigos não é a correta)
+- **Fonte do logotipo**: Forevs (OH no Type) — *confirmada* (informada pelo time em 2026-11-30 e conferida no desenho (U com haste); o selo usa um peso mais pesado que o Regular)
 - **Teste visual**: abra `teste-de-uso.html` no navegador (escada de tamanhos, teste de pixel 16/32 px, fundos, 1 cor, contextos)
 
 ## 2. Cores oficiais
@@ -58,6 +58,10 @@ Selo circular com a flor-psi (ψ) ao centro. Os lockups horizontal e vertical fo
 | `svg/psicologia-horizontal-cor.svg` | cor oficial (master) |
 | `svg/psicologia-horizontal-mono-004867.svg` | monocromático na cor #004867 |
 | `svg/psicologia-horizontal-white.svg` | branco 1 cor (fundos escuros) |
+| `svg/psicologia-mundus-black.svg` | preto 1 cor |
+| `svg/psicologia-mundus-cor.svg` | cor oficial (master) |
+| `svg/psicologia-mundus-mono-004867.svg` | monocromático na cor #004867 |
+| `svg/psicologia-mundus-white.svg` | branco 1 cor (fundos escuros) |
 | `svg/psicologia-simbolo-app-icon.svg` | ícone de app (marca sobre a cor) |
 | `svg/psicologia-simbolo-black.svg` | preto 1 cor |
 | `svg/psicologia-simbolo-cor.svg` | cor oficial (master) |

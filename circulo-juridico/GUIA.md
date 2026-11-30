@@ -25,7 +25,7 @@ Brasão com coroa, espada e arcada romana em traço dourado sobre azul noturno. 
   - Variação: Brasão + "CÍRCULO JURÍDICO · MMXXV" → `svg/circulo-juridico-vertical-cor.svg`
   - Variação: Brasão sem texto → `svg/circulo-juridico-simbolo-cor.svg`
 
-- **Fonte do logotipo**: semelhante à Marcellus — *a confirmar* (comparação: J e R diferem; não é a Marcellus pura)
+- **Fonte do logotipo**: Marcellus — *confirmada* (informada pelo time em 2026-11-30; o J e o R foram redesenhados no logo)
 - **Teste visual**: abra `teste-de-uso.html` no navegador (escada de tamanhos, teste de pixel 16/32 px, fundos, 1 cor, contextos)
 
 ## 2. Cores oficiais

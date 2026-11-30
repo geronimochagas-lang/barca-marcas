@@ -24,7 +24,7 @@ Wordmark espaçado em moldura dupla. Versão BR = marca preta sobre Dourado Sola
   - **Oficial**: LOGOS em moldura dupla → `svg/logos-simbolo-cor.svg`
   - Variação: Negativo: use logos-simbolo-white.svg sobre fundo escuro → `svg/logos-simbolo-cor.svg`
 
-- **Fonte do logotipo**: Marcellus — *provável* (comparação: 78%; o "G" do logo tem espora própria)
+- **Fonte do logotipo**: Marcellus — *provável* (comparação: 78%, mesma família do Círculo Jurídico; o "G" do logo tem espora própria)
 - **Teste visual**: abra `teste-de-uso.html` no navegador (escada de tamanhos, teste de pixel 16/32 px, fundos, 1 cor, contextos)
 
 ## 2. Cores oficiais
