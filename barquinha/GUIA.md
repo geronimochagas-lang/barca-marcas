@@ -25,7 +25,7 @@ Barco de papel facetado. Os vazados internos são furos reais: sobre fundo color
   - Variação: Barco sem texto → `svg/barquinha-simbolo-cor.svg`
   - Variação: Badge circular azul → `svg/barquinha-badge-cor.svg`
 
-- **Fonte do logotipo**: geométrica bold (próxima da Poppins Bold) — *a confirmar* (comparação inconclusiva: 86%)
+- **Fonte do logotipo**: Outfit Bold — *provável* (fonte de apoio da marca e do site barquinha.com.br; comparação letra a letra: 85% (b, h e u do logo diferem))
 - **Teste visual**: abra `teste-de-uso.html` no navegador (escada de tamanhos, teste de pixel 16/32 px, fundos, 1 cor, contextos)
 
 ## 2. Cores oficiais

@@ -24,7 +24,7 @@ Torre de xadrez geométrica. Funciona perfeitamente a 16 px; é a marca mais rob
   - **Oficial**: Torre + "REALPOLITIK" em caixa → `svg/realpolitik-horizontal-cor.svg`
   - Variação: Torre sem texto → `svg/realpolitik-simbolo-cor.svg`
 
-- **Fonte do logotipo**: grotesca geométrica larga (semelhante à Montserrat SemiBold) — *a confirmar* (comparação inconclusiva: 80%)
+- **Fonte do logotipo**: Archivo SemiExpanded SemiBold — *provável* (fonte do site realpolitiklivros.com.br; comparação letra a letra: 85% (R e P do logo diferem))
 - **Teste visual**: abra `teste-de-uso.html` no navegador (escada de tamanhos, teste de pixel 16/32 px, fundos, 1 cor, contextos)
 
 ## 2. Cores oficiais

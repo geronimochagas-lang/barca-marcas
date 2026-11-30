@@ -24,7 +24,7 @@ Selo postal circular com globo e envelope. O texto do anel some abaixo de 48 px:
   - **Oficial**: Selo postal "CARTAS DO MUNDO" → `svg/cartas-do-mundo-simbolo-cor.svg`
   - Variação: Globo sem texto → `svg/cartas-do-mundo-simbolo-pequeno-cor.svg`
 
-- **Fonte do logotipo**: geométrica pesada (próxima da Poppins ExtraBold / Parkinsans) — *a confirmar* (comparação inconclusiva: 87%)
+- **Fonte do logotipo**: General Sans Bold (Fontshare) — *confirmada* (fonte principal do site cartasdomundo.com.br; comparação letra a letra: 95%)
 - **Teste visual**: abra `teste-de-uso.html` no navegador (escada de tamanhos, teste de pixel 16/32 px, fundos, 1 cor, contextos)
 
 ## 2. Cores oficiais

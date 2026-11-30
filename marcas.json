@@ -303,9 +303,9 @@
     "texto": "Archivo"
    },
    "fonte_logo": {
-    "nome": "grotesca geométrica larga (semelhante à Montserrat SemiBold)",
-    "status": "a confirmar",
-    "como": "comparação inconclusiva: 80%"
+    "nome": "Archivo SemiExpanded SemiBold",
+    "status": "provável",
+    "como": "fonte do site realpolitiklivros.com.br; comparação letra a letra: 85% (R e P do logo diferem)"
    },
    "logo_oficial": {
     "descricao": "Torre + \"REALPOLITIK\" em caixa",
@@ -996,9 +996,9 @@
     "texto": "Outfit"
    },
    "fonte_logo": {
-    "nome": "geométrica bold (próxima da Poppins Bold)",
-    "status": "a confirmar",
-    "como": "comparação inconclusiva: 86%"
+    "nome": "Outfit Bold",
+    "status": "provável",
+    "como": "fonte de apoio da marca e do site barquinha.com.br; comparação letra a letra: 85% (b, h e u do logo diferem)"
    },
    "logo_oficial": {
     "descricao": "Barco + \"barquinha / literária\"",
@@ -1104,9 +1104,9 @@
     "texto": "Parkinsans"
    },
    "fonte_logo": {
-    "nome": "geométrica pesada (próxima da Poppins ExtraBold / Parkinsans)",
-    "status": "a confirmar",
-    "como": "comparação inconclusiva: 87%"
+    "nome": "General Sans Bold (Fontshare)",
+    "status": "confirmada",
+    "como": "fonte principal do site cartasdomundo.com.br; comparação letra a letra: 95%"
    },
    "logo_oficial": {
     "descricao": "Selo postal \"CARTAS DO MUNDO\"",
