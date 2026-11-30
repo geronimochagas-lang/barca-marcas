@@ -6,8 +6,8 @@ url: "https://clubinhocatolico.com"
 tagline: "Livros para seu filho crescer na fé."
 cor_primaria: "#00AEEF"
 fontes_web: ["Averia Serif Libre", "Albert Sans"]
-data: 2026-11-05
-fonte_da_verdade: "Cores aprovadas pelo usuário em 2026-11-05 a partir do cruzamento arquivo do logo × PRODUCT_SPEC × card barca.cc × site do selo"
+data: 2026-11-30
+fonte_da_verdade: "Cores aprovadas pelo usuário em 2026-11-30 a partir do cruzamento arquivo do logo × PRODUCT_SPEC × card barca.cc × site do selo"
 tags: [guia-de-marca, identidade-visual, clubinho-catolico]
 ---
 
@@ -15,13 +15,17 @@ tags: [guia-de-marca, identidade-visual, clubinho-catolico]
 
 > *Livros para seu filho crescer na fé.* · Catolicismo infantil · [clubinhocatolico.com](https://clubinhocatolico.com)
 
-<img src="png/clubinho-catolico-simbolo-cor-512.png" width="160" alt="Clubinho Católico">
+<img src="png/clubinho-catolico-empilhado-cor-1200.png" width="220" alt="Clubinho Católico">
 
 ## 1. A marca
 Auréola sobre dois "C" entrelaçados com asas; versão empilhada com "clubinho / católico". Arquivos vieram da pasta do Clube Católico (estavam no lugar errado) — corrigido em 2026-11-05.
 
-- **Versões**: símbolo · lockups: empilhado
-- **Master**: `svg/clubinho-catolico-simbolo-cor.svg` (vetor limpo, sem fundo, recortado a partir de `Visual ID/Asset 2.svg`)
+- **Versões aprovadas (validação 2026-11-30)**
+  - **Oficial**: Símbolo + "clubinho / católico" → `svg/clubinho-catolico-empilhado-cor.svg`
+  - Variação: Auréola + CC com asas → `svg/clubinho-catolico-simbolo-cor.svg`
+  - Variação: Badge circular azul → `svg/clubinho-catolico-badge-cor.svg`
+
+- **Fonte do logotipo**: Decoy Bold — *confirmada* (anotada no arquivo e embutida no catolico-D03.ai)
 - **Teste visual**: abra `teste-de-uso.html` no navegador (escada de tamanhos, teste de pixel 16/32 px, fundos, 1 cor, contextos)
 
 ## 2. Cores oficiais
@@ -37,7 +41,7 @@ Auréola sobre dois "C" entrelaçados com asas; versão empilhada com "clubinho 
 
 ## 3. Tipografia de apoio
 - **Títulos**: Averia Serif Libre · **Texto**: Albert Sans
-- Fonte: levantamento do site oficial em 2026-11-05. Não substituem a marca — nunca redigite o logotipo com elas.
+- Fonte: levantamento do site oficial em 2026-11-30. Não substituem a marca — nunca redigite o logotipo com elas.
 - Capas e miolo seguem o projeto gráfico de cada livro (ver `PRODUCT_SPEC.md`).
 
 ## 4. Área de proteção e tamanho mínimo
@@ -48,6 +52,7 @@ Auréola sobre dois "C" entrelaçados com asas; versão empilhada com "clubinho 
 ## 5. Arquivos do kit
 | Arquivo | Para quê |
 |---|---|
+| `svg/clubinho-catolico-badge-cor.svg` | cor oficial (master) |
 | `svg/clubinho-catolico-empilhado-black.svg` | preto 1 cor |
 | `svg/clubinho-catolico-empilhado-cor.svg` | cor oficial (master) |
 | `svg/clubinho-catolico-empilhado-mono-00aeef.svg` | monocromático na cor #00AEEF |
@@ -69,4 +74,4 @@ Não distorcer · não recolorir fora da paleta · não girar · não aplicar so
 Auditoria: 5 microformas (<1 px a 32 px) no desenho — sobras de vetorização; invisíveis no uso, limpar no .ai quando possível.
 
 ---
-*Gerado em 2026-11-05 com a skill logo-design (kaankiziltug/logo-design-skill) a partir das marcas existentes — nenhuma marca foi redesenhada. Ver o [README](../README.md).*
+*Gerado em 2026-11-30 com a skill logo-design (kaankiziltug/logo-design-skill) a partir das marcas existentes — nenhuma marca foi redesenhada. Ver o [README](../README.md).*

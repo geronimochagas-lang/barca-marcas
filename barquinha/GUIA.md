@@ -6,8 +6,8 @@ url: "https://barquinha.com.br"
 tagline: "Embarque no mundo da leitura."
 cor_primaria: "#0137A4"
 fontes_web: ["Lilita One", "Outfit"]
-data: 2026-11-05
-fonte_da_verdade: "Cores aprovadas pelo usuário em 2026-11-05 a partir do cruzamento arquivo do logo × PRODUCT_SPEC × card barca.cc × site do selo"
+data: 2026-11-30
+fonte_da_verdade: "Cores aprovadas pelo usuário em 2026-11-30 a partir do cruzamento arquivo do logo × PRODUCT_SPEC × card barca.cc × site do selo"
 tags: [guia-de-marca, identidade-visual, barquinha]
 ---
 
@@ -15,13 +15,17 @@ tags: [guia-de-marca, identidade-visual, barquinha]
 
 > *Embarque no mundo da leitura.* · Literatura infantil · [barquinha.com.br](https://barquinha.com.br)
 
-<img src="png/barquinha-simbolo-cor-512.png" width="160" alt="Barquinha Literária">
+<img src="png/barquinha-empilhado-cor-1200.png" width="220" alt="Barquinha Literária">
 
 ## 1. A marca
 Barco de papel facetado. Os vazados internos são furos reais: sobre fundo colorido a cor aparece dentro do barco.
 
-- **Versões**: símbolo · lockups: empilhado
-- **Master**: `svg/barquinha-simbolo-cor.svg` (vetor limpo, sem fundo, recortado a partir de `Visual ID/Asset 2.svg`)
+- **Versões aprovadas (validação 2026-11-30)**
+  - **Oficial**: Barco + "barquinha / literária" → `svg/barquinha-empilhado-cor.svg`
+  - Variação: Barco sem texto → `svg/barquinha-simbolo-cor.svg`
+  - Variação: Badge circular azul → `svg/barquinha-badge-cor.svg`
+
+- **Fonte do logotipo**: geométrica bold (próxima da Poppins Bold) — *a confirmar* (comparação inconclusiva: 86%)
 - **Teste visual**: abra `teste-de-uso.html` no navegador (escada de tamanhos, teste de pixel 16/32 px, fundos, 1 cor, contextos)
 
 ## 2. Cores oficiais
@@ -37,7 +41,7 @@ Barco de papel facetado. Os vazados internos são furos reais: sobre fundo color
 
 ## 3. Tipografia de apoio
 - **Títulos**: Lilita One · **Texto**: Outfit
-- Fonte: levantamento do site oficial em 2026-11-05. Não substituem a marca — nunca redigite o logotipo com elas.
+- Fonte: levantamento do site oficial em 2026-11-30. Não substituem a marca — nunca redigite o logotipo com elas.
 - Capas e miolo seguem o projeto gráfico de cada livro (ver `PRODUCT_SPEC.md`).
 
 ## 4. Área de proteção e tamanho mínimo
@@ -48,6 +52,7 @@ Barco de papel facetado. Os vazados internos são furos reais: sobre fundo color
 ## 5. Arquivos do kit
 | Arquivo | Para quê |
 |---|---|
+| `svg/barquinha-badge-cor.svg` | cor oficial (master) |
 | `svg/barquinha-empilhado-black.svg` | preto 1 cor |
 | `svg/barquinha-empilhado-cor.svg` | cor oficial (master) |
 | `svg/barquinha-empilhado-mono-0137a4.svg` | monocromático na cor #0137A4 |
@@ -71,4 +76,4 @@ Não distorcer · não recolorir fora da paleta · não girar · não aplicar so
 Auditoria: 9 arestas 0,3–3° fora do ângulo limpo — intencional nas facetas do barco.
 
 ---
-*Gerado em 2026-11-05 com a skill logo-design (kaankiziltug/logo-design-skill) a partir das marcas existentes — nenhuma marca foi redesenhada. Ver o [README](../README.md).*
+*Gerado em 2026-11-30 com a skill logo-design (kaankiziltug/logo-design-skill) a partir das marcas existentes — nenhuma marca foi redesenhada. Ver o [README](../README.md).*

@@ -6,8 +6,8 @@ url: "https://bibliotecapop.com"
 tagline: "Grandes livros no seu bolso."
 cor_primaria: "#D74B2C"
 fontes_web: ["Supreme", "Iosevka"]
-data: 2026-11-05
-fonte_da_verdade: "Cores aprovadas pelo usuário em 2026-11-05 a partir do cruzamento arquivo do logo × PRODUCT_SPEC × card barca.cc × site do selo"
+data: 2026-11-30
+fonte_da_verdade: "Cores aprovadas pelo usuário em 2026-11-30 a partir do cruzamento arquivo do logo × PRODUCT_SPEC × card barca.cc × site do selo"
 tags: [guia-de-marca, identidade-visual, biblioteca-pop]
 ---
 
@@ -15,13 +15,19 @@ tags: [guia-de-marca, identidade-visual, biblioteca-pop]
 
 > *Grandes livros no seu bolso.* · Livros pocket · [bibliotecapop.com](https://bibliotecapop.com)
 
-<img src="png/biblioteca-pop-simbolo-cor-512.png" width="160" alt="Biblioteca.pop">
+<img src="png/biblioteca-pop-simbolo-cor-512.png" width="220" alt="Biblioteca.pop">
 
 ## 1. A marca
 Círculo cheio com ".pop" vazado. As letras são furos reais: sobre fundo colorido, a cor do fundo aparece dentro das letras.
 
-- **Versões**: símbolo
-- **Master**: `svg/biblioteca-pop-simbolo-cor.svg` (vetor limpo, sem fundo, recortado a partir de `Assets/SVG/Asset 1.svg`)
+- **Versões aprovadas (validação 2026-11-30)**
+  - **Oficial**: ".pop" vazado em círculo cheio → `svg/biblioteca-pop-simbolo-cor.svg`
+  - Variação: "Biblioteca / .pop" → `svg/biblioteca-pop-biblioteca-cor.svg`
+  - Variação: "Biblio- / teca.pop" → `svg/biblioteca-pop-biblioteca-2linhas-cor.svg`
+  - Variação: ".pop" → `svg/biblioteca-pop-pop-cor.svg`
+  - Variação: Barras + ".pop" → `svg/biblioteca-pop-barras-cor.svg`
+
+- **Fonte do logotipo**: Iosevka Semibold — *confirmada* (fonte embutida no D01.ai)
 - **Teste visual**: abra `teste-de-uso.html` no navegador (escada de tamanhos, teste de pixel 16/32 px, fundos, 1 cor, contextos)
 
 ## 2. Cores oficiais
@@ -37,7 +43,7 @@ Círculo cheio com ".pop" vazado. As letras são furos reais: sobre fundo colori
 
 ## 3. Tipografia de apoio
 - **Títulos**: Supreme · **Texto**: Iosevka
-- Fonte: levantamento do site oficial em 2026-11-05. Não substituem a marca — nunca redigite o logotipo com elas.
+- Fonte: levantamento do site oficial em 2026-11-30. Não substituem a marca — nunca redigite o logotipo com elas.
 - Capas e miolo seguem o projeto gráfico de cada livro (ver `PRODUCT_SPEC.md`).
 
 ## 4. Área de proteção e tamanho mínimo
@@ -48,6 +54,22 @@ Círculo cheio com ".pop" vazado. As letras são furos reais: sobre fundo colori
 ## 5. Arquivos do kit
 | Arquivo | Para quê |
 |---|---|
+| `svg/biblioteca-pop-barras-black.svg` | preto 1 cor |
+| `svg/biblioteca-pop-barras-cor.svg` | cor oficial (master) |
+| `svg/biblioteca-pop-barras-mono-d74b2c.svg` | monocromático na cor #D74B2C |
+| `svg/biblioteca-pop-barras-white.svg` | branco 1 cor (fundos escuros) |
+| `svg/biblioteca-pop-biblioteca-2linhas-black.svg` | preto 1 cor |
+| `svg/biblioteca-pop-biblioteca-2linhas-cor.svg` | cor oficial (master) |
+| `svg/biblioteca-pop-biblioteca-2linhas-mono-d74b2c.svg` | monocromático na cor #D74B2C |
+| `svg/biblioteca-pop-biblioteca-2linhas-white.svg` | branco 1 cor (fundos escuros) |
+| `svg/biblioteca-pop-biblioteca-black.svg` | preto 1 cor |
+| `svg/biblioteca-pop-biblioteca-cor.svg` | cor oficial (master) |
+| `svg/biblioteca-pop-biblioteca-mono-d74b2c.svg` | monocromático na cor #D74B2C |
+| `svg/biblioteca-pop-biblioteca-white.svg` | branco 1 cor (fundos escuros) |
+| `svg/biblioteca-pop-pop-black.svg` | preto 1 cor |
+| `svg/biblioteca-pop-pop-cor.svg` | cor oficial (master) |
+| `svg/biblioteca-pop-pop-mono-d74b2c.svg` | monocromático na cor #D74B2C |
+| `svg/biblioteca-pop-pop-white.svg` | branco 1 cor (fundos escuros) |
 | `svg/biblioteca-pop-simbolo-app-icon.svg` | ícone de app (marca sobre a cor) |
 | `svg/biblioteca-pop-simbolo-black.svg` | preto 1 cor |
 | `svg/biblioteca-pop-simbolo-cor.svg` | cor oficial (master) |
@@ -66,4 +88,4 @@ Não distorcer · não recolorir fora da paleta · não girar · não aplicar so
 Auditoria da skill sem alertas relevantes.
 
 ---
-*Gerado em 2026-11-05 com a skill logo-design (kaankiziltug/logo-design-skill) a partir das marcas existentes — nenhuma marca foi redesenhada. Ver o [README](../README.md).*
+*Gerado em 2026-11-30 com a skill logo-design (kaankiziltug/logo-design-skill) a partir das marcas existentes — nenhuma marca foi redesenhada. Ver o [README](../README.md).*

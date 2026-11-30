@@ -6,8 +6,8 @@ url: "https://clube.capital"
 tagline: "De cabeça no mundo dos negócios."
 cor_primaria: "#174F38"
 fontes_web: ["Instrument Sans", "Bebas Neue"]
-data: 2026-11-05
-fonte_da_verdade: "Cores aprovadas pelo usuário em 2026-11-05 a partir do cruzamento arquivo do logo × PRODUCT_SPEC × card barca.cc × site do selo"
+data: 2026-11-30
+fonte_da_verdade: "Cores aprovadas pelo usuário em 2026-11-30 a partir do cruzamento arquivo do logo × PRODUCT_SPEC × card barca.cc × site do selo"
 tags: [guia-de-marca, identidade-visual, clube-capital]
 ---
 
@@ -15,13 +15,18 @@ tags: [guia-de-marca, identidade-visual, clube-capital]
 
 > *De cabeça no mundo dos negócios.* · Negócios · [clube.capital](https://clube.capital)
 
-<img src="png/clube-capital-simbolo-cor-512.png" width="160" alt="Clube Capital">
+<img src="png/clube-capital-horizontal-cor-1200.png" width="220" alt="Clube Capital">
 
 ## 1. A marca
-Quatro módulos chanfrados formando um "C" quadrado. Lockups horizontal, vertical e circular disponíveis.
+Quatro módulos chanfrados formando um "C" quadrado. Lockup horizontal é o oficial; o selo circular foi descartado na validação.
 
-- **Versões**: símbolo · lockups: horizontal, vertical, circular
-- **Master**: `svg/clube-capital-simbolo-cor.svg` (vetor limpo, sem fundo, recortado a partir de `Assets/logo-capital.svg`)
+- **Versões aprovadas (validação 2026-11-30)**
+  - **Oficial**: Lockup horizontal → `svg/clube-capital-horizontal-cor.svg`
+  - Variação: Lockup vertical → `svg/clube-capital-vertical-cor.svg`
+  - Variação: "C" modular sem texto → `svg/clube-capital-simbolo-cor.svg`
+  - Descartado: `clube-capital-circular`
+
+- **Fonte do logotipo**: Instrument Sans SemiBold — *confirmada* (comparação letra a letra: 97%)
 - **Teste visual**: abra `teste-de-uso.html` no navegador (escada de tamanhos, teste de pixel 16/32 px, fundos, 1 cor, contextos)
 
 ## 2. Cores oficiais
@@ -37,7 +42,7 @@ Quatro módulos chanfrados formando um "C" quadrado. Lockups horizontal, vertica
 
 ## 3. Tipografia de apoio
 - **Títulos**: Instrument Sans · **Texto**: Bebas Neue
-- Fonte: levantamento do site oficial em 2026-11-05. Não substituem a marca — nunca redigite o logotipo com elas.
+- Fonte: levantamento do site oficial em 2026-11-30. Não substituem a marca — nunca redigite o logotipo com elas.
 - Capas e miolo seguem o projeto gráfico de cada livro (ver `PRODUCT_SPEC.md`).
 
 ## 4. Área de proteção e tamanho mínimo
@@ -48,10 +53,6 @@ Quatro módulos chanfrados formando um "C" quadrado. Lockups horizontal, vertica
 ## 5. Arquivos do kit
 | Arquivo | Para quê |
 |---|---|
-| `svg/clube-capital-circular-black.svg` | preto 1 cor |
-| `svg/clube-capital-circular-cor.svg` | cor oficial (master) |
-| `svg/clube-capital-circular-mono-174f38.svg` | monocromático na cor #174F38 |
-| `svg/clube-capital-circular-white.svg` | branco 1 cor (fundos escuros) |
 | `svg/clube-capital-horizontal-black.svg` | preto 1 cor |
 | `svg/clube-capital-horizontal-cor.svg` | cor oficial (master) |
 | `svg/clube-capital-horizontal-mono-174f38.svg` | monocromático na cor #174F38 |
@@ -77,4 +78,4 @@ Não distorcer · não recolorir fora da paleta · não girar · não aplicar so
 Auditoria da skill sem alertas relevantes.
 
 ---
-*Gerado em 2026-11-05 com a skill logo-design (kaankiziltug/logo-design-skill) a partir das marcas existentes — nenhuma marca foi redesenhada. Ver o [README](../README.md).*
+*Gerado em 2026-11-30 com a skill logo-design (kaankiziltug/logo-design-skill) a partir das marcas existentes — nenhuma marca foi redesenhada. Ver o [README](../README.md).*

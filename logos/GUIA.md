@@ -6,8 +6,8 @@ url: "https://clubedefilosofia.com"
 tagline: "A filosofia nasce do espanto."
 cor_primaria: "#FDBD00"
 fontes_web: ["Source Serif Pro", "Source Sans 3"]
-data: 2026-11-05
-fonte_da_verdade: "Cores aprovadas pelo usuário em 2026-11-05 a partir do cruzamento arquivo do logo × PRODUCT_SPEC × card barca.cc × site do selo"
+data: 2026-11-30
+fonte_da_verdade: "Cores aprovadas pelo usuário em 2026-11-30 a partir do cruzamento arquivo do logo × PRODUCT_SPEC × card barca.cc × site do selo"
 tags: [guia-de-marca, identidade-visual, logos]
 ---
 
@@ -15,13 +15,16 @@ tags: [guia-de-marca, identidade-visual, logos]
 
 > *A filosofia nasce do espanto.* · Filosofia · [clubedefilosofia.com](https://clubedefilosofia.com)
 
-<img src="png/logos-simbolo-cor-512.png" width="160" alt="Logos — Clube de Filosofia">
+<img src="png/logos-simbolo-cor-512.png" width="220" alt="Logos — Clube de Filosofia">
 
 ## 1. A marca
 Wordmark espaçado em moldura dupla. Versão BR = marca preta sobre Dourado Solar; versão US = marca branca sobre Carmesim. A moldura fina some abaixo de ~120 px de largura: no digital pequeno use o app-icon.
 
-- **Versões**: símbolo
-- **Master**: `svg/logos-simbolo-cor.svg` (vetor limpo, sem fundo, recortado a partir de `Assets/logo-logos-br.svg`)
+- **Versões aprovadas (validação 2026-11-30)**
+  - **Oficial**: LOGOS em moldura dupla → `svg/logos-simbolo-cor.svg`
+  - Variação: Negativo: use logos-simbolo-white.svg sobre fundo escuro → `svg/logos-simbolo-cor.svg`
+
+- **Fonte do logotipo**: Marcellus — *provável* (comparação: 78%; o "G" do logo tem espora própria)
 - **Teste visual**: abra `teste-de-uso.html` no navegador (escada de tamanhos, teste de pixel 16/32 px, fundos, 1 cor, contextos)
 
 ## 2. Cores oficiais
@@ -38,7 +41,7 @@ Wordmark espaçado em moldura dupla. Versão BR = marca preta sobre Dourado Sola
 
 ## 3. Tipografia de apoio
 - **Títulos**: Source Serif Pro · **Texto**: Source Sans 3
-- Fonte: levantamento do site oficial em 2026-11-05. Não substituem a marca — nunca redigite o logotipo com elas.
+- Fonte: levantamento do site oficial em 2026-11-30. Não substituem a marca — nunca redigite o logotipo com elas.
 - Capas e miolo seguem o projeto gráfico de cada livro (ver `PRODUCT_SPEC.md`).
 
 ## 4. Área de proteção e tamanho mínimo
@@ -67,4 +70,4 @@ Não distorcer · não recolorir fora da paleta · não girar · não aplicar so
 Auditoria da skill sem alertas relevantes.
 
 ---
-*Gerado em 2026-11-05 com a skill logo-design (kaankiziltug/logo-design-skill) a partir das marcas existentes — nenhuma marca foi redesenhada. Ver o [README](../README.md).*
+*Gerado em 2026-11-30 com a skill logo-design (kaankiziltug/logo-design-skill) a partir das marcas existentes — nenhuma marca foi redesenhada. Ver o [README](../README.md).*

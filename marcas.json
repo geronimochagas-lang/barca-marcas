@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-11-05",
+ "atualizado": "2026-11-30",
  "base_raw": "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main",
  "selos": [
   {
@@ -25,8 +25,18 @@
     "titulos": "Bebas Neue",
     "texto": "Radio Canada Big"
    },
-   "logo_svg": "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/barca/svg/barca-simbolo-cor.svg",
-   "logo_png": "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/barca/png/barca-simbolo-cor-2048.png",
+   "fonte_logo": {
+    "nome": "Bebas Neue",
+    "status": "confirmada",
+    "como": "comparação letra a letra: 95% de coincidência"
+   },
+   "logo_oficial": {
+    "descricao": "Wordmark BARCA entre filetes",
+    "svg": "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/barca/svg/barca-simbolo-cor.svg",
+    "png": "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/barca/png/barca-simbolo-cor-2048.png"
+   },
+   "variacoes": [],
+   "pendente": null,
    "favicon_ico": "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/barca/web/favicon.ico",
    "guia": "https://github.com/geronimochagas-lang/barca-marcas/blob/main/barca/GUIA.md",
    "arquivos": [
@@ -98,8 +108,23 @@
     "titulos": "Source Serif Pro",
     "texto": "Source Sans 3"
    },
-   "logo_svg": "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/logos/svg/logos-simbolo-cor.svg",
-   "logo_png": "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/logos/png/logos-simbolo-cor-2048.png",
+   "fonte_logo": {
+    "nome": "Marcellus",
+    "status": "provável",
+    "como": "comparação: 78%; o \"G\" do logo tem espora própria"
+   },
+   "logo_oficial": {
+    "descricao": "LOGOS em moldura dupla",
+    "svg": "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/logos/svg/logos-simbolo-cor.svg",
+    "png": "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/logos/png/logos-simbolo-cor-2048.png"
+   },
+   "variacoes": [
+    {
+     "descricao": "Negativo: use logos-simbolo-white.svg sobre fundo escuro",
+     "svg": "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/logos/svg/logos-simbolo-cor.svg"
+    }
+   ],
+   "pendente": null,
    "favicon_ico": "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/logos/web/favicon.ico",
    "guia": "https://github.com/geronimochagas-lang/barca-marcas/blob/main/logos/GUIA.md",
    "arquivos": [
@@ -169,11 +194,38 @@
     "titulos": "Marcellus",
     "texto": "Merriweather Sans"
    },
-   "logo_svg": "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/circulo-juridico/svg/circulo-juridico-simbolo-cor.svg",
-   "logo_png": "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/circulo-juridico/png/circulo-juridico-simbolo-cor-2048.png",
+   "fonte_logo": {
+    "nome": "semelhante à Marcellus",
+    "status": "a confirmar",
+    "como": "comparação: J e R diferem; não é a Marcellus pura"
+   },
+   "logo_oficial": {
+    "descricao": "Selo circular \"CÍRCULO · JURÍDICO · MMXXV\"",
+    "svg": "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/circulo-juridico/svg/circulo-juridico-selo-cor.svg",
+    "png": "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/circulo-juridico/png/circulo-juridico-selo-cor-3000.png"
+   },
+   "variacoes": [
+    {
+     "descricao": "Brasão + \"CÍRCULO JURÍDICO · MMXXV\"",
+     "svg": "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/circulo-juridico/svg/circulo-juridico-vertical-cor.svg"
+    },
+    {
+     "descricao": "Brasão sem texto",
+     "svg": "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/circulo-juridico/svg/circulo-juridico-simbolo-cor.svg"
+    }
+   ],
+   "pendente": null,
    "favicon_ico": "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/circulo-juridico/web/favicon.ico",
    "guia": "https://github.com/geronimochagas-lang/barca-marcas/blob/main/circulo-juridico/GUIA.md",
    "arquivos": [
+    "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/circulo-juridico/png/circulo-juridico-selo-black-1200.png",
+    "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/circulo-juridico/png/circulo-juridico-selo-black-3000.png",
+    "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/circulo-juridico/png/circulo-juridico-selo-cor-1200.png",
+    "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/circulo-juridico/png/circulo-juridico-selo-cor-3000.png",
+    "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/circulo-juridico/png/circulo-juridico-selo-mono-000042-1200.png",
+    "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/circulo-juridico/png/circulo-juridico-selo-mono-000042-3000.png",
+    "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/circulo-juridico/png/circulo-juridico-selo-white-1200.png",
+    "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/circulo-juridico/png/circulo-juridico-selo-white-3000.png",
     "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/circulo-juridico/png/circulo-juridico-simbolo-app-icon-2048.png",
     "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/circulo-juridico/png/circulo-juridico-simbolo-app-icon-512.png",
     "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/circulo-juridico/png/circulo-juridico-simbolo-black-2048.png",
@@ -186,12 +238,28 @@
     "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/circulo-juridico/png/circulo-juridico-simbolo-square-512.png",
     "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/circulo-juridico/png/circulo-juridico-simbolo-white-2048.png",
     "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/circulo-juridico/png/circulo-juridico-simbolo-white-512.png",
+    "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/circulo-juridico/png/circulo-juridico-vertical-black-1200.png",
+    "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/circulo-juridico/png/circulo-juridico-vertical-black-3000.png",
+    "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/circulo-juridico/png/circulo-juridico-vertical-cor-1200.png",
+    "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/circulo-juridico/png/circulo-juridico-vertical-cor-3000.png",
+    "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/circulo-juridico/png/circulo-juridico-vertical-mono-000042-1200.png",
+    "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/circulo-juridico/png/circulo-juridico-vertical-mono-000042-3000.png",
+    "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/circulo-juridico/png/circulo-juridico-vertical-white-1200.png",
+    "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/circulo-juridico/png/circulo-juridico-vertical-white-3000.png",
+    "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/circulo-juridico/svg/circulo-juridico-selo-black.svg",
+    "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/circulo-juridico/svg/circulo-juridico-selo-cor.svg",
+    "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/circulo-juridico/svg/circulo-juridico-selo-mono-000042.svg",
+    "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/circulo-juridico/svg/circulo-juridico-selo-white.svg",
     "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/circulo-juridico/svg/circulo-juridico-simbolo-app-icon.svg",
     "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/circulo-juridico/svg/circulo-juridico-simbolo-black.svg",
     "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/circulo-juridico/svg/circulo-juridico-simbolo-cor.svg",
     "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/circulo-juridico/svg/circulo-juridico-simbolo-favicon.svg",
     "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/circulo-juridico/svg/circulo-juridico-simbolo-square.svg",
     "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/circulo-juridico/svg/circulo-juridico-simbolo-white.svg",
+    "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/circulo-juridico/svg/circulo-juridico-vertical-black.svg",
+    "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/circulo-juridico/svg/circulo-juridico-vertical-cor.svg",
+    "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/circulo-juridico/svg/circulo-juridico-vertical-mono-000042.svg",
+    "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/circulo-juridico/svg/circulo-juridico-vertical-white.svg",
     "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/circulo-juridico/web/apple-touch-icon.png",
     "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/circulo-juridico/web/circulo-juridico-app-icon.svg",
     "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/circulo-juridico/web/circulo-juridico-favicon.svg",
@@ -234,11 +302,34 @@
     "titulos": "EB Garamond",
     "texto": "Archivo"
    },
-   "logo_svg": "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/realpolitik/svg/realpolitik-simbolo-cor.svg",
-   "logo_png": "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/realpolitik/png/realpolitik-simbolo-cor-2048.png",
+   "fonte_logo": {
+    "nome": "grotesca geométrica larga (semelhante à Montserrat SemiBold)",
+    "status": "a confirmar",
+    "como": "comparação inconclusiva: 80%"
+   },
+   "logo_oficial": {
+    "descricao": "Torre + \"REALPOLITIK\" em caixa",
+    "svg": "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/realpolitik/svg/realpolitik-horizontal-cor.svg",
+    "png": "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/realpolitik/png/realpolitik-horizontal-cor-3000.png"
+   },
+   "variacoes": [
+    {
+     "descricao": "Torre sem texto",
+     "svg": "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/realpolitik/svg/realpolitik-simbolo-cor.svg"
+    }
+   ],
+   "pendente": null,
    "favicon_ico": "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/realpolitik/web/favicon.ico",
    "guia": "https://github.com/geronimochagas-lang/barca-marcas/blob/main/realpolitik/GUIA.md",
    "arquivos": [
+    "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/realpolitik/png/realpolitik-horizontal-black-1200.png",
+    "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/realpolitik/png/realpolitik-horizontal-black-3000.png",
+    "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/realpolitik/png/realpolitik-horizontal-cor-1200.png",
+    "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/realpolitik/png/realpolitik-horizontal-cor-3000.png",
+    "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/realpolitik/png/realpolitik-horizontal-mono-000000-1200.png",
+    "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/realpolitik/png/realpolitik-horizontal-mono-000000-3000.png",
+    "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/realpolitik/png/realpolitik-horizontal-white-1200.png",
+    "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/realpolitik/png/realpolitik-horizontal-white-3000.png",
     "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/realpolitik/png/realpolitik-simbolo-app-icon-2048.png",
     "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/realpolitik/png/realpolitik-simbolo-app-icon-512.png",
     "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/realpolitik/png/realpolitik-simbolo-black-2048.png",
@@ -251,6 +342,10 @@
     "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/realpolitik/png/realpolitik-simbolo-square-512.png",
     "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/realpolitik/png/realpolitik-simbolo-white-2048.png",
     "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/realpolitik/png/realpolitik-simbolo-white-512.png",
+    "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/realpolitik/svg/realpolitik-horizontal-black.svg",
+    "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/realpolitik/svg/realpolitik-horizontal-cor.svg",
+    "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/realpolitik/svg/realpolitik-horizontal-mono-000000.svg",
+    "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/realpolitik/svg/realpolitik-horizontal-white.svg",
     "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/realpolitik/svg/realpolitik-simbolo-app-icon.svg",
     "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/realpolitik/svg/realpolitik-simbolo-black.svg",
     "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/realpolitik/svg/realpolitik-simbolo-cor.svg",
@@ -299,11 +394,70 @@
     "titulos": "Supreme",
     "texto": "Iosevka"
    },
-   "logo_svg": "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/biblioteca-pop/svg/biblioteca-pop-simbolo-cor.svg",
-   "logo_png": "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/biblioteca-pop/png/biblioteca-pop-simbolo-cor-2048.png",
+   "fonte_logo": {
+    "nome": "Iosevka Semibold",
+    "status": "confirmada",
+    "como": "fonte embutida no D01.ai"
+   },
+   "logo_oficial": {
+    "descricao": "\".pop\" vazado em círculo cheio",
+    "svg": "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/biblioteca-pop/svg/biblioteca-pop-simbolo-cor.svg",
+    "png": "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/biblioteca-pop/png/biblioteca-pop-simbolo-cor-2048.png"
+   },
+   "variacoes": [
+    {
+     "descricao": "\"Biblioteca / .pop\"",
+     "svg": "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/biblioteca-pop/svg/biblioteca-pop-biblioteca-cor.svg"
+    },
+    {
+     "descricao": "\"Biblio- / teca.pop\"",
+     "svg": "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/biblioteca-pop/svg/biblioteca-pop-biblioteca-2linhas-cor.svg"
+    },
+    {
+     "descricao": "\".pop\"",
+     "svg": "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/biblioteca-pop/svg/biblioteca-pop-pop-cor.svg"
+    },
+    {
+     "descricao": "Barras + \".pop\"",
+     "svg": "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/biblioteca-pop/svg/biblioteca-pop-barras-cor.svg"
+    }
+   ],
+   "pendente": null,
    "favicon_ico": "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/biblioteca-pop/web/favicon.ico",
    "guia": "https://github.com/geronimochagas-lang/barca-marcas/blob/main/biblioteca-pop/GUIA.md",
    "arquivos": [
+    "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/biblioteca-pop/png/biblioteca-pop-barras-black-1200.png",
+    "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/biblioteca-pop/png/biblioteca-pop-barras-black-3000.png",
+    "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/biblioteca-pop/png/biblioteca-pop-barras-cor-1200.png",
+    "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/biblioteca-pop/png/biblioteca-pop-barras-cor-3000.png",
+    "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/biblioteca-pop/png/biblioteca-pop-barras-mono-d74b2c-1200.png",
+    "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/biblioteca-pop/png/biblioteca-pop-barras-mono-d74b2c-3000.png",
+    "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/biblioteca-pop/png/biblioteca-pop-barras-white-1200.png",
+    "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/biblioteca-pop/png/biblioteca-pop-barras-white-3000.png",
+    "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/biblioteca-pop/png/biblioteca-pop-biblioteca-2linhas-black-1200.png",
+    "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/biblioteca-pop/png/biblioteca-pop-biblioteca-2linhas-black-3000.png",
+    "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/biblioteca-pop/png/biblioteca-pop-biblioteca-2linhas-cor-1200.png",
+    "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/biblioteca-pop/png/biblioteca-pop-biblioteca-2linhas-cor-3000.png",
+    "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/biblioteca-pop/png/biblioteca-pop-biblioteca-2linhas-mono-d74b2c-1200.png",
+    "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/biblioteca-pop/png/biblioteca-pop-biblioteca-2linhas-mono-d74b2c-3000.png",
+    "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/biblioteca-pop/png/biblioteca-pop-biblioteca-2linhas-white-1200.png",
+    "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/biblioteca-pop/png/biblioteca-pop-biblioteca-2linhas-white-3000.png",
+    "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/biblioteca-pop/png/biblioteca-pop-biblioteca-black-1200.png",
+    "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/biblioteca-pop/png/biblioteca-pop-biblioteca-black-3000.png",
+    "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/biblioteca-pop/png/biblioteca-pop-biblioteca-cor-1200.png",
+    "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/biblioteca-pop/png/biblioteca-pop-biblioteca-cor-3000.png",
+    "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/biblioteca-pop/png/biblioteca-pop-biblioteca-mono-d74b2c-1200.png",
+    "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/biblioteca-pop/png/biblioteca-pop-biblioteca-mono-d74b2c-3000.png",
+    "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/biblioteca-pop/png/biblioteca-pop-biblioteca-white-1200.png",
+    "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/biblioteca-pop/png/biblioteca-pop-biblioteca-white-3000.png",
+    "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/biblioteca-pop/png/biblioteca-pop-pop-black-1200.png",
+    "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/biblioteca-pop/png/biblioteca-pop-pop-black-3000.png",
+    "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/biblioteca-pop/png/biblioteca-pop-pop-cor-1200.png",
+    "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/biblioteca-pop/png/biblioteca-pop-pop-cor-3000.png",
+    "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/biblioteca-pop/png/biblioteca-pop-pop-mono-d74b2c-1200.png",
+    "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/biblioteca-pop/png/biblioteca-pop-pop-mono-d74b2c-3000.png",
+    "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/biblioteca-pop/png/biblioteca-pop-pop-white-1200.png",
+    "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/biblioteca-pop/png/biblioteca-pop-pop-white-3000.png",
     "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/biblioteca-pop/png/biblioteca-pop-simbolo-app-icon-2048.png",
     "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/biblioteca-pop/png/biblioteca-pop-simbolo-app-icon-512.png",
     "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/biblioteca-pop/png/biblioteca-pop-simbolo-black-2048.png",
@@ -320,6 +474,22 @@
     "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/biblioteca-pop/png/biblioteca-pop-simbolo-square-512.png",
     "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/biblioteca-pop/png/biblioteca-pop-simbolo-white-2048.png",
     "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/biblioteca-pop/png/biblioteca-pop-simbolo-white-512.png",
+    "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/biblioteca-pop/svg/biblioteca-pop-barras-black.svg",
+    "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/biblioteca-pop/svg/biblioteca-pop-barras-cor.svg",
+    "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/biblioteca-pop/svg/biblioteca-pop-barras-mono-d74b2c.svg",
+    "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/biblioteca-pop/svg/biblioteca-pop-barras-white.svg",
+    "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/biblioteca-pop/svg/biblioteca-pop-biblioteca-2linhas-black.svg",
+    "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/biblioteca-pop/svg/biblioteca-pop-biblioteca-2linhas-cor.svg",
+    "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/biblioteca-pop/svg/biblioteca-pop-biblioteca-2linhas-mono-d74b2c.svg",
+    "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/biblioteca-pop/svg/biblioteca-pop-biblioteca-2linhas-white.svg",
+    "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/biblioteca-pop/svg/biblioteca-pop-biblioteca-black.svg",
+    "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/biblioteca-pop/svg/biblioteca-pop-biblioteca-cor.svg",
+    "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/biblioteca-pop/svg/biblioteca-pop-biblioteca-mono-d74b2c.svg",
+    "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/biblioteca-pop/svg/biblioteca-pop-biblioteca-white.svg",
+    "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/biblioteca-pop/svg/biblioteca-pop-pop-black.svg",
+    "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/biblioteca-pop/svg/biblioteca-pop-pop-cor.svg",
+    "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/biblioteca-pop/svg/biblioteca-pop-pop-mono-d74b2c.svg",
+    "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/biblioteca-pop/svg/biblioteca-pop-pop-white.svg",
     "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/biblioteca-pop/svg/biblioteca-pop-simbolo-app-icon.svg",
     "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/biblioteca-pop/svg/biblioteca-pop-simbolo-black.svg",
     "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/biblioteca-pop/svg/biblioteca-pop-simbolo-cor.svg",
@@ -370,8 +540,27 @@
     "titulos": "Barlow",
     "texto": "Work Sans"
    },
-   "logo_svg": "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/pessoa/svg/pessoa-simbolo-cor.svg",
-   "logo_png": "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/pessoa/png/pessoa-simbolo-cor-2048.png",
+   "fonte_logo": {
+    "nome": "Barlow Condensed SemiBold",
+    "status": "confirmada",
+    "como": "comparação: 88%; P, E, S e A coincidem; o \"ô\" é desenhado"
+   },
+   "logo_oficial": {
+    "descricao": "Wordmark \"PESSÔA\"",
+    "svg": "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/pessoa/svg/pessoa-wordmark-cor.svg",
+    "png": "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/pessoa/png/pessoa-wordmark-cor-3000.png"
+   },
+   "variacoes": [
+    {
+     "descricao": "\"ô\" de PESSÔA (o com a barra do circunflexo)",
+     "svg": "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/pessoa/svg/pessoa-simbolo-cor.svg"
+    },
+    {
+     "descricao": "Tag \"PESSÔA\" em caixa (cor, negativo e rosa)",
+     "svg": "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/pessoa/svg/pessoa-tag-cor.svg"
+    }
+   ],
+   "pendente": null,
    "favicon_ico": "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/pessoa/web/favicon.ico",
    "guia": "https://github.com/geronimochagas-lang/barca-marcas/blob/main/pessoa/GUIA.md",
    "arquivos": [
@@ -391,6 +580,20 @@
     "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/pessoa/png/pessoa-simbolo-square-512.png",
     "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/pessoa/png/pessoa-simbolo-white-2048.png",
     "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/pessoa/png/pessoa-simbolo-white-512.png",
+    "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/pessoa/png/pessoa-tag-cor-1200.png",
+    "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/pessoa/png/pessoa-tag-cor-3000.png",
+    "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/pessoa/png/pessoa-tag-negativo-1200.png",
+    "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/pessoa/png/pessoa-tag-negativo-3000.png",
+    "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/pessoa/png/pessoa-tag-rosa-1200.png",
+    "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/pessoa/png/pessoa-tag-rosa-3000.png",
+    "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/pessoa/png/pessoa-wordmark-black-1200.png",
+    "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/pessoa/png/pessoa-wordmark-black-3000.png",
+    "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/pessoa/png/pessoa-wordmark-cor-1200.png",
+    "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/pessoa/png/pessoa-wordmark-cor-3000.png",
+    "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/pessoa/png/pessoa-wordmark-mono-f73c93-1200.png",
+    "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/pessoa/png/pessoa-wordmark-mono-f73c93-3000.png",
+    "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/pessoa/png/pessoa-wordmark-white-1200.png",
+    "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/pessoa/png/pessoa-wordmark-white-3000.png",
     "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/pessoa/svg/pessoa-simbolo-app-icon.svg",
     "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/pessoa/svg/pessoa-simbolo-black.svg",
     "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/pessoa/svg/pessoa-simbolo-cor.svg",
@@ -399,6 +602,13 @@
     "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/pessoa/svg/pessoa-simbolo-mono-f73c93.svg",
     "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/pessoa/svg/pessoa-simbolo-square.svg",
     "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/pessoa/svg/pessoa-simbolo-white.svg",
+    "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/pessoa/svg/pessoa-tag-cor.svg",
+    "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/pessoa/svg/pessoa-tag-negativo.svg",
+    "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/pessoa/svg/pessoa-tag-rosa.svg",
+    "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/pessoa/svg/pessoa-wordmark-black.svg",
+    "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/pessoa/svg/pessoa-wordmark-cor.svg",
+    "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/pessoa/svg/pessoa-wordmark-mono-f73c93.svg",
+    "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/pessoa/svg/pessoa-wordmark-white.svg",
     "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/pessoa/web/apple-touch-icon.png",
     "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/pessoa/web/favicon-16.png",
     "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/pessoa/web/favicon-32.png",
@@ -441,11 +651,42 @@
     "titulos": "Crimson Pro",
     "texto": "DM Sans"
    },
-   "logo_svg": "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/psicologia/svg/psicologia-simbolo-cor.svg",
-   "logo_png": "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/psicologia/png/psicologia-simbolo-cor-2048.png",
+   "fonte_logo": {
+    "nome": "glífica do selo (não identificada)",
+    "status": "a confirmar",
+    "como": "letras extraídas do selo oficial e usadas nos lockups; a Forevs dos lockups antigos não é a correta"
+   },
+   "logo_oficial": {
+    "descricao": "Selo \"CLUBE · DE PSICOLOGIA\"",
+    "svg": "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/psicologia/svg/psicologia-simbolo-cor.svg",
+    "png": "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/psicologia/png/psicologia-simbolo-cor-2048.png"
+   },
+   "variacoes": [
+    {
+     "descricao": "Flor + \"CLUBE DE / PSICOLOGIA\" horizontal (refeito com as letras do selo)",
+     "svg": "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/psicologia/svg/psicologia-horizontal-cor.svg"
+    },
+    {
+     "descricao": "Flor + \"CLUBE DE / PSICOLOGIA\" vertical (refeito com as letras do selo)",
+     "svg": "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/psicologia/svg/psicologia-vertical-cor.svg"
+    },
+    {
+     "descricao": "Flor-psi sem texto",
+     "svg": "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/psicologia/svg/psicologia-simbolo-pequeno-cor.svg"
+    }
+   ],
+   "pendente": "Selo \"MUNDUS MENTIS\": aprovado só com a fonte do selo; faltam as letras M, N e T, que não existem no selo oficial.",
    "favicon_ico": "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/psicologia/web/favicon.ico",
    "guia": "https://github.com/geronimochagas-lang/barca-marcas/blob/main/psicologia/GUIA.md",
    "arquivos": [
+    "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/psicologia/png/psicologia-horizontal-black-1200.png",
+    "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/psicologia/png/psicologia-horizontal-black-3000.png",
+    "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/psicologia/png/psicologia-horizontal-cor-1200.png",
+    "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/psicologia/png/psicologia-horizontal-cor-3000.png",
+    "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/psicologia/png/psicologia-horizontal-mono-004867-1200.png",
+    "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/psicologia/png/psicologia-horizontal-mono-004867-3000.png",
+    "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/psicologia/png/psicologia-horizontal-white-1200.png",
+    "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/psicologia/png/psicologia-horizontal-white-3000.png",
     "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/psicologia/png/psicologia-simbolo-app-icon-2048.png",
     "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/psicologia/png/psicologia-simbolo-app-icon-512.png",
     "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/psicologia/png/psicologia-simbolo-black-2048.png",
@@ -464,6 +705,18 @@
     "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/psicologia/png/psicologia-simbolo-square-512.png",
     "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/psicologia/png/psicologia-simbolo-white-2048.png",
     "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/psicologia/png/psicologia-simbolo-white-512.png",
+    "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/psicologia/png/psicologia-vertical-black-1200.png",
+    "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/psicologia/png/psicologia-vertical-black-3000.png",
+    "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/psicologia/png/psicologia-vertical-cor-1200.png",
+    "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/psicologia/png/psicologia-vertical-cor-3000.png",
+    "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/psicologia/png/psicologia-vertical-mono-004867-1200.png",
+    "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/psicologia/png/psicologia-vertical-mono-004867-3000.png",
+    "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/psicologia/png/psicologia-vertical-white-1200.png",
+    "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/psicologia/png/psicologia-vertical-white-3000.png",
+    "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/psicologia/svg/psicologia-horizontal-black.svg",
+    "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/psicologia/svg/psicologia-horizontal-cor.svg",
+    "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/psicologia/svg/psicologia-horizontal-mono-004867.svg",
+    "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/psicologia/svg/psicologia-horizontal-white.svg",
     "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/psicologia/svg/psicologia-simbolo-app-icon.svg",
     "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/psicologia/svg/psicologia-simbolo-black.svg",
     "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/psicologia/svg/psicologia-simbolo-cor.svg",
@@ -473,6 +726,10 @@
     "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/psicologia/svg/psicologia-simbolo-pequeno.svg",
     "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/psicologia/svg/psicologia-simbolo-square.svg",
     "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/psicologia/svg/psicologia-simbolo-white.svg",
+    "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/psicologia/svg/psicologia-vertical-black.svg",
+    "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/psicologia/svg/psicologia-vertical-cor.svg",
+    "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/psicologia/svg/psicologia-vertical-mono-004867.svg",
+    "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/psicologia/svg/psicologia-vertical-white.svg",
     "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/psicologia/web/apple-touch-icon.png",
     "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/psicologia/web/favicon-16.png",
     "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/psicologia/web/favicon-32.png",
@@ -515,11 +772,38 @@
     "titulos": "Faculty Glyphic",
     "texto": "Work Sans"
    },
-   "logo_svg": "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/clube-catolico/svg/clube-catolico-simbolo-cor.svg",
-   "logo_png": "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/clube-catolico/png/clube-catolico-simbolo-cor-2048.png",
+   "fonte_logo": {
+    "nome": "Adelon",
+    "status": "confirmada",
+    "como": "fonte embutida no CatLogo260309.ai"
+   },
+   "logo_oficial": {
+    "descricao": "Selo Cruz de Jerusalém \"CLUBE CATÓLICO · S·I·C·E·I·T\"",
+    "svg": "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/clube-catolico/svg/clube-catolico-simbolo-cor.svg",
+    "png": "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/clube-catolico/png/clube-catolico-simbolo-cor-2048.png"
+   },
+   "variacoes": [
+    {
+     "descricao": "Cruz em anel, sem texto",
+     "svg": "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/clube-catolico/svg/clube-catolico-cruz-anel-cor.svg"
+    },
+    {
+     "descricao": "Cruz sem anel",
+     "svg": "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/clube-catolico/svg/clube-catolico-simbolo-pequeno-cor.svg"
+    }
+   ],
+   "pendente": null,
    "favicon_ico": "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/clube-catolico/web/favicon.ico",
    "guia": "https://github.com/geronimochagas-lang/barca-marcas/blob/main/clube-catolico/GUIA.md",
    "arquivos": [
+    "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/clube-catolico/png/clube-catolico-cruz-anel-black-1200.png",
+    "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/clube-catolico/png/clube-catolico-cruz-anel-black-3000.png",
+    "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/clube-catolico/png/clube-catolico-cruz-anel-cor-1200.png",
+    "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/clube-catolico/png/clube-catolico-cruz-anel-cor-3000.png",
+    "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/clube-catolico/png/clube-catolico-cruz-anel-mono-053b72-1200.png",
+    "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/clube-catolico/png/clube-catolico-cruz-anel-mono-053b72-3000.png",
+    "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/clube-catolico/png/clube-catolico-cruz-anel-white-1200.png",
+    "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/clube-catolico/png/clube-catolico-cruz-anel-white-3000.png",
     "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/clube-catolico/png/clube-catolico-simbolo-app-icon-2048.png",
     "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/clube-catolico/png/clube-catolico-simbolo-app-icon-512.png",
     "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/clube-catolico/png/clube-catolico-simbolo-black-2048.png",
@@ -536,6 +820,10 @@
     "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/clube-catolico/png/clube-catolico-simbolo-square-512.png",
     "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/clube-catolico/png/clube-catolico-simbolo-white-2048.png",
     "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/clube-catolico/png/clube-catolico-simbolo-white-512.png",
+    "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/clube-catolico/svg/clube-catolico-cruz-anel-black.svg",
+    "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/clube-catolico/svg/clube-catolico-cruz-anel-cor.svg",
+    "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/clube-catolico/svg/clube-catolico-cruz-anel-mono-053b72.svg",
+    "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/clube-catolico/svg/clube-catolico-cruz-anel-white.svg",
     "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/clube-catolico/svg/clube-catolico-simbolo-app-icon.svg",
     "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/clube-catolico/svg/clube-catolico-simbolo-black.svg",
     "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/clube-catolico/svg/clube-catolico-simbolo-cor.svg",
@@ -586,11 +874,32 @@
     "titulos": "Averia Serif Libre",
     "texto": "Albert Sans"
    },
-   "logo_svg": "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/clubinho-catolico/svg/clubinho-catolico-simbolo-cor.svg",
-   "logo_png": "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/clubinho-catolico/png/clubinho-catolico-simbolo-cor-2048.png",
+   "fonte_logo": {
+    "nome": "Decoy Bold",
+    "status": "confirmada",
+    "como": "anotada no arquivo e embutida no catolico-D03.ai"
+   },
+   "logo_oficial": {
+    "descricao": "Símbolo + \"clubinho / católico\"",
+    "svg": "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/clubinho-catolico/svg/clubinho-catolico-empilhado-cor.svg",
+    "png": "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/clubinho-catolico/png/clubinho-catolico-empilhado-cor-3000.png"
+   },
+   "variacoes": [
+    {
+     "descricao": "Auréola + CC com asas",
+     "svg": "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/clubinho-catolico/svg/clubinho-catolico-simbolo-cor.svg"
+    },
+    {
+     "descricao": "Badge circular azul",
+     "svg": "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/clubinho-catolico/svg/clubinho-catolico-badge-cor.svg"
+    }
+   ],
+   "pendente": null,
    "favicon_ico": "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/clubinho-catolico/web/favicon.ico",
    "guia": "https://github.com/geronimochagas-lang/barca-marcas/blob/main/clubinho-catolico/GUIA.md",
    "arquivos": [
+    "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/clubinho-catolico/png/clubinho-catolico-badge-cor-1200.png",
+    "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/clubinho-catolico/png/clubinho-catolico-badge-cor-3000.png",
     "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/clubinho-catolico/png/clubinho-catolico-empilhado-black-1200.png",
     "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/clubinho-catolico/png/clubinho-catolico-empilhado-black-3000.png",
     "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/clubinho-catolico/png/clubinho-catolico-empilhado-cor-1200.png",
@@ -613,6 +922,7 @@
     "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/clubinho-catolico/png/clubinho-catolico-simbolo-square-512.png",
     "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/clubinho-catolico/png/clubinho-catolico-simbolo-white-2048.png",
     "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/clubinho-catolico/png/clubinho-catolico-simbolo-white-512.png",
+    "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/clubinho-catolico/svg/clubinho-catolico-badge-cor.svg",
     "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/clubinho-catolico/svg/clubinho-catolico-empilhado-black.svg",
     "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/clubinho-catolico/svg/clubinho-catolico-empilhado-cor.svg",
     "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/clubinho-catolico/svg/clubinho-catolico-empilhado-mono-00aeef.svg",
@@ -666,11 +976,32 @@
     "titulos": "Lilita One",
     "texto": "Outfit"
    },
-   "logo_svg": "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/barquinha/svg/barquinha-simbolo-cor.svg",
-   "logo_png": "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/barquinha/png/barquinha-simbolo-cor-2048.png",
+   "fonte_logo": {
+    "nome": "geométrica bold (próxima da Poppins Bold)",
+    "status": "a confirmar",
+    "como": "comparação inconclusiva: 86%"
+   },
+   "logo_oficial": {
+    "descricao": "Barco + \"barquinha / literária\"",
+    "svg": "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/barquinha/svg/barquinha-empilhado-cor.svg",
+    "png": "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/barquinha/png/barquinha-empilhado-cor-3000.png"
+   },
+   "variacoes": [
+    {
+     "descricao": "Barco sem texto",
+     "svg": "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/barquinha/svg/barquinha-simbolo-cor.svg"
+    },
+    {
+     "descricao": "Badge circular azul",
+     "svg": "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/barquinha/svg/barquinha-badge-cor.svg"
+    }
+   ],
+   "pendente": null,
    "favicon_ico": "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/barquinha/web/favicon.ico",
    "guia": "https://github.com/geronimochagas-lang/barca-marcas/blob/main/barquinha/GUIA.md",
    "arquivos": [
+    "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/barquinha/png/barquinha-badge-cor-1200.png",
+    "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/barquinha/png/barquinha-badge-cor-3000.png",
     "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/barquinha/png/barquinha-empilhado-black-1200.png",
     "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/barquinha/png/barquinha-empilhado-black-3000.png",
     "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/barquinha/png/barquinha-empilhado-cor-1200.png",
@@ -697,6 +1028,7 @@
     "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/barquinha/png/barquinha-simbolo-square-512.png",
     "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/barquinha/png/barquinha-simbolo-white-2048.png",
     "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/barquinha/png/barquinha-simbolo-white-512.png",
+    "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/barquinha/svg/barquinha-badge-cor.svg",
     "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/barquinha/svg/barquinha-empilhado-black.svg",
     "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/barquinha/svg/barquinha-empilhado-cor.svg",
     "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/barquinha/svg/barquinha-empilhado-mono-0137a4.svg",
@@ -752,8 +1084,23 @@
     "titulos": "General Sans",
     "texto": "Parkinsans"
    },
-   "logo_svg": "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/cartas-do-mundo/svg/cartas-do-mundo-simbolo-cor.svg",
-   "logo_png": "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/cartas-do-mundo/png/cartas-do-mundo-simbolo-cor-2048.png",
+   "fonte_logo": {
+    "nome": "geométrica pesada (próxima da Poppins ExtraBold / Parkinsans)",
+    "status": "a confirmar",
+    "como": "comparação inconclusiva: 87%"
+   },
+   "logo_oficial": {
+    "descricao": "Selo postal \"CARTAS DO MUNDO\"",
+    "svg": "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/cartas-do-mundo/svg/cartas-do-mundo-simbolo-cor.svg",
+    "png": "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/cartas-do-mundo/png/cartas-do-mundo-simbolo-cor-2048.png"
+   },
+   "variacoes": [
+    {
+     "descricao": "Globo sem texto",
+     "svg": "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/cartas-do-mundo/svg/cartas-do-mundo-simbolo-pequeno-cor.svg"
+    }
+   ],
+   "pendente": null,
    "favicon_ico": "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/cartas-do-mundo/web/favicon.ico",
    "guia": "https://github.com/geronimochagas-lang/barca-marcas/blob/main/cartas-do-mundo/GUIA.md",
    "arquivos": [
@@ -823,19 +1170,30 @@
     "titulos": "Instrument Sans",
     "texto": "Bebas Neue"
    },
-   "logo_svg": "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/clube-capital/svg/clube-capital-simbolo-cor.svg",
-   "logo_png": "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/clube-capital/png/clube-capital-simbolo-cor-2048.png",
+   "fonte_logo": {
+    "nome": "Instrument Sans SemiBold",
+    "status": "confirmada",
+    "como": "comparação letra a letra: 97%"
+   },
+   "logo_oficial": {
+    "descricao": "Lockup horizontal",
+    "svg": "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/clube-capital/svg/clube-capital-horizontal-cor.svg",
+    "png": "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/clube-capital/png/clube-capital-horizontal-cor-3000.png"
+   },
+   "variacoes": [
+    {
+     "descricao": "Lockup vertical",
+     "svg": "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/clube-capital/svg/clube-capital-vertical-cor.svg"
+    },
+    {
+     "descricao": "\"C\" modular sem texto",
+     "svg": "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/clube-capital/svg/clube-capital-simbolo-cor.svg"
+    }
+   ],
+   "pendente": null,
    "favicon_ico": "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/clube-capital/web/favicon.ico",
    "guia": "https://github.com/geronimochagas-lang/barca-marcas/blob/main/clube-capital/GUIA.md",
    "arquivos": [
-    "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/clube-capital/png/clube-capital-circular-black-1200.png",
-    "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/clube-capital/png/clube-capital-circular-black-3000.png",
-    "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/clube-capital/png/clube-capital-circular-cor-1200.png",
-    "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/clube-capital/png/clube-capital-circular-cor-3000.png",
-    "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/clube-capital/png/clube-capital-circular-mono-174f38-1200.png",
-    "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/clube-capital/png/clube-capital-circular-mono-174f38-3000.png",
-    "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/clube-capital/png/clube-capital-circular-white-1200.png",
-    "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/clube-capital/png/clube-capital-circular-white-3000.png",
     "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/clube-capital/png/clube-capital-horizontal-black-1200.png",
     "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/clube-capital/png/clube-capital-horizontal-black-3000.png",
     "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/clube-capital/png/clube-capital-horizontal-cor-1200.png",
@@ -866,10 +1224,6 @@
     "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/clube-capital/png/clube-capital-vertical-mono-174f38-3000.png",
     "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/clube-capital/png/clube-capital-vertical-white-1200.png",
     "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/clube-capital/png/clube-capital-vertical-white-3000.png",
-    "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/clube-capital/svg/clube-capital-circular-black.svg",
-    "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/clube-capital/svg/clube-capital-circular-cor.svg",
-    "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/clube-capital/svg/clube-capital-circular-mono-174f38.svg",
-    "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/clube-capital/svg/clube-capital-circular-white.svg",
     "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/clube-capital/svg/clube-capital-horizontal-black.svg",
     "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/clube-capital/svg/clube-capital-horizontal-cor.svg",
     "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/clube-capital/svg/clube-capital-horizontal-mono-174f38.svg",
@@ -927,11 +1281,38 @@
     "titulos": "Adelon",
     "texto": "Source Sans 3"
    },
-   "logo_svg": "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/timeless/svg/timeless-simbolo-cor.svg",
-   "logo_png": "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/timeless/png/timeless-simbolo-cor-2048.png",
+   "fonte_logo": {
+    "nome": "AdelonSerial",
+    "status": "confirmada",
+    "como": "fonte embutida no TBC_ID02.ai"
+   },
+   "logo_oficial": {
+    "descricao": "Selo \"TIMELESS BOOK CLUB · IN TEMPORE VERITAS\"",
+    "svg": "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/timeless/svg/timeless-selo-cor.svg",
+    "png": "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/timeless/png/timeless-selo-cor-3000.png"
+   },
+   "variacoes": [
+    {
+     "descricao": "TC + \"TIMELESS / BOOK·CLUB\"",
+     "svg": "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/timeless/svg/timeless-horizontal-cor.svg"
+    },
+    {
+     "descricao": "Monograma \"TC\"",
+     "svg": "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/timeless/svg/timeless-simbolo-cor.svg"
+    }
+   ],
+   "pendente": null,
    "favicon_ico": "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/timeless/web/favicon.ico",
    "guia": "https://github.com/geronimochagas-lang/barca-marcas/blob/main/timeless/GUIA.md",
    "arquivos": [
+    "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/timeless/png/timeless-horizontal-black-1200.png",
+    "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/timeless/png/timeless-horizontal-black-3000.png",
+    "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/timeless/png/timeless-horizontal-cor-1200.png",
+    "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/timeless/png/timeless-horizontal-cor-3000.png",
+    "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/timeless/png/timeless-horizontal-mono-000000-1200.png",
+    "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/timeless/png/timeless-horizontal-mono-000000-3000.png",
+    "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/timeless/png/timeless-horizontal-white-1200.png",
+    "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/timeless/png/timeless-horizontal-white-3000.png",
     "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/timeless/png/timeless-selo-black-1200.png",
     "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/timeless/png/timeless-selo-black-3000.png",
     "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/timeless/png/timeless-selo-cor-1200.png",
@@ -954,6 +1335,10 @@
     "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/timeless/png/timeless-simbolo-square-512.png",
     "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/timeless/png/timeless-simbolo-white-2048.png",
     "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/timeless/png/timeless-simbolo-white-512.png",
+    "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/timeless/svg/timeless-horizontal-black.svg",
+    "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/timeless/svg/timeless-horizontal-cor.svg",
+    "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/timeless/svg/timeless-horizontal-mono-000000.svg",
+    "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/timeless/svg/timeless-horizontal-white.svg",
     "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/timeless/svg/timeless-selo-black.svg",
     "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/timeless/svg/timeless-selo-cor.svg",
     "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/timeless/svg/timeless-selo-mono-111111.svg",

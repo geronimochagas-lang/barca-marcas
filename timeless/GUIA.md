@@ -6,8 +6,8 @@ url: "https://timelessbookclub.com"
 tagline: "Build the library that outlasts you."
 cor_primaria: "#111111"
 fontes_web: ["Adelon", "Source Sans 3"]
-data: 2026-11-05
-fonte_da_verdade: "Cores aprovadas pelo usuário em 2026-11-05 a partir do cruzamento arquivo do logo × PRODUCT_SPEC × card barca.cc × site do selo"
+data: 2026-11-30
+fonte_da_verdade: "Cores aprovadas pelo usuário em 2026-11-30 a partir do cruzamento arquivo do logo × PRODUCT_SPEC × card barca.cc × site do selo"
 tags: [guia-de-marca, identidade-visual, timeless]
 ---
 
@@ -15,13 +15,17 @@ tags: [guia-de-marca, identidade-visual, timeless]
 
 > *Build the library that outlasts you.* · Clássicos em inglês · [timelessbookclub.com](https://timelessbookclub.com)
 
-<img src="png/timeless-simbolo-cor-512.png" width="160" alt="Timeless Book Club">
+<img src="png/timeless-selo-cor-1200.png" width="220" alt="Timeless Book Club">
 
 ## 1. A marca
-Monograma "TC" (livro aberto) em oval; versão selo com "TIMELESS BOOK CLUB · IN TEMPORE VERITAS". Os lockups horizontais (TIMELESS BOOKCLUB) usam a fonte AdelonSerial como texto vivo e ficaram fora do kit até a fonte ser contornada.
+Monograma "TC" (livro aberto); selo oficial com "TIMELESS BOOK CLUB · IN TEMPORE VERITAS"; lockup horizontal "TIMELESS / BOOK·CLUB" exportado em curvas do TBC_ID02.ai.
 
-- **Versões**: símbolo · lockups: selo
-- **Master**: `svg/timeless-simbolo-cor.svg` (vetor limpo, sem fundo, recortado a partir de `Visual ID/Asset 2.svg`)
+- **Versões aprovadas (validação 2026-11-30)**
+  - **Oficial**: Selo "TIMELESS BOOK CLUB · IN TEMPORE VERITAS" → `svg/timeless-selo-cor.svg`
+  - Variação: TC + "TIMELESS / BOOK·CLUB" → `svg/timeless-horizontal-cor.svg`
+  - Variação: Monograma "TC" → `svg/timeless-simbolo-cor.svg`
+
+- **Fonte do logotipo**: AdelonSerial — *confirmada* (fonte embutida no TBC_ID02.ai)
 - **Teste visual**: abra `teste-de-uso.html` no navegador (escada de tamanhos, teste de pixel 16/32 px, fundos, 1 cor, contextos)
 
 ## 2. Cores oficiais
@@ -37,7 +41,7 @@ Monograma "TC" (livro aberto) em oval; versão selo com "TIMELESS BOOK CLUB · I
 
 ## 3. Tipografia de apoio
 - **Títulos**: Adelon · **Texto**: Source Sans 3
-- Fonte: levantamento do site oficial em 2026-11-05. Não substituem a marca — nunca redigite o logotipo com elas.
+- Fonte: levantamento do site oficial em 2026-11-30. Não substituem a marca — nunca redigite o logotipo com elas.
 - Capas e miolo seguem o projeto gráfico de cada livro (ver `PRODUCT_SPEC.md`).
 
 ## 4. Área de proteção e tamanho mínimo
@@ -48,6 +52,10 @@ Monograma "TC" (livro aberto) em oval; versão selo com "TIMELESS BOOK CLUB · I
 ## 5. Arquivos do kit
 | Arquivo | Para quê |
 |---|---|
+| `svg/timeless-horizontal-black.svg` | preto 1 cor |
+| `svg/timeless-horizontal-cor.svg` | cor oficial (master) |
+| `svg/timeless-horizontal-mono-000000.svg` | monocromático na cor #000000 |
+| `svg/timeless-horizontal-white.svg` | branco 1 cor (fundos escuros) |
 | `svg/timeless-selo-black.svg` | preto 1 cor |
 | `svg/timeless-selo-cor.svg` | cor oficial (master) |
 | `svg/timeless-selo-mono-111111.svg` | monocromático na cor #111111 |
@@ -69,4 +77,4 @@ Não distorcer · não recolorir fora da paleta · não girar · não aplicar so
 Auditoria da skill sem alertas relevantes.
 
 ---
-*Gerado em 2026-11-05 com a skill logo-design (kaankiziltug/logo-design-skill) a partir das marcas existentes — nenhuma marca foi redesenhada. Ver o [README](../README.md).*
+*Gerado em 2026-11-30 com a skill logo-design (kaankiziltug/logo-design-skill) a partir das marcas existentes — nenhuma marca foi redesenhada. Ver o [README](../README.md).*

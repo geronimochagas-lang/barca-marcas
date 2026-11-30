@@ -6,8 +6,8 @@ url: "https://barca.cc"
 tagline: "Cultura, pesquisa e arte."
 cor_primaria: "#173E9E"
 fontes_web: ["Bebas Neue", "Radio Canada Big"]
-data: 2026-11-05
-fonte_da_verdade: "Cores aprovadas pelo usuário em 2026-11-05 a partir do cruzamento arquivo do logo × PRODUCT_SPEC × card barca.cc × site do selo"
+data: 2026-11-30
+fonte_da_verdade: "Cores aprovadas pelo usuário em 2026-11-30 a partir do cruzamento arquivo do logo × PRODUCT_SPEC × card barca.cc × site do selo"
 tags: [guia-de-marca, identidade-visual, barca]
 ---
 
@@ -15,13 +15,15 @@ tags: [guia-de-marca, identidade-visual, barca]
 
 > *Cultura, pesquisa e arte.* · Aceleradora de cultura · [barca.cc](https://barca.cc)
 
-<img src="png/barca-simbolo-cor-512.png" width="160" alt="BARCA">
+<img src="png/barca-simbolo-cor-512.png" width="220" alt="BARCA">
 
 ## 1. A marca
 Marca tipográfica entre dois filetes. Impresso das caixas em Pantone Reflex Blue C (arquivos em `Assets/caixas barca`).
 
-- **Versões**: símbolo
-- **Master**: `svg/barca-simbolo-cor.svg` (vetor limpo, sem fundo, recortado a partir de `Assets/logo-barca.svg`)
+- **Versões aprovadas (validação 2026-11-30)**
+  - **Oficial**: Wordmark BARCA entre filetes → `svg/barca-simbolo-cor.svg`
+
+- **Fonte do logotipo**: Bebas Neue — *confirmada* (comparação letra a letra: 95% de coincidência)
 - **Teste visual**: abra `teste-de-uso.html` no navegador (escada de tamanhos, teste de pixel 16/32 px, fundos, 1 cor, contextos)
 
 ## 2. Cores oficiais
@@ -36,7 +38,7 @@ Marca tipográfica entre dois filetes. Impresso das caixas em Pantone Reflex Blu
 
 ## 3. Tipografia de apoio
 - **Títulos**: Bebas Neue · **Texto**: Radio Canada Big
-- Fonte: levantamento do site oficial em 2026-11-05. Não substituem a marca — nunca redigite o logotipo com elas.
+- Fonte: levantamento do site oficial em 2026-11-30. Não substituem a marca — nunca redigite o logotipo com elas.
 - Capas e miolo seguem o projeto gráfico de cada livro (ver `PRODUCT_SPEC.md`).
 
 ## 4. Área de proteção e tamanho mínimo
@@ -64,4 +66,4 @@ Não distorcer · não recolorir fora da paleta · não girar · não aplicar so
 Auditoria da skill sem alertas relevantes.
 
 ---
-*Gerado em 2026-11-05 com a skill logo-design (kaankiziltug/logo-design-skill) a partir das marcas existentes — nenhuma marca foi redesenhada. Ver o [README](../README.md).*
+*Gerado em 2026-11-30 com a skill logo-design (kaankiziltug/logo-design-skill) a partir das marcas existentes — nenhuma marca foi redesenhada. Ver o [README](../README.md).*

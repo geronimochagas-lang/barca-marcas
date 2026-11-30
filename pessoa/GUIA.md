@@ -6,8 +6,8 @@ url: "https://pessoaeditora.com.br"
 tagline: "A nova casa da literatura."
 cor_primaria: "#F73C93"
 fontes_web: ["Barlow", "Work Sans"]
-data: 2026-11-05
-fonte_da_verdade: "Cores aprovadas pelo usuário em 2026-11-05 a partir do cruzamento arquivo do logo × PRODUCT_SPEC × card barca.cc × site do selo"
+data: 2026-11-30
+fonte_da_verdade: "Cores aprovadas pelo usuário em 2026-11-30 a partir do cruzamento arquivo do logo × PRODUCT_SPEC × card barca.cc × site do selo"
 tags: [guia-de-marca, identidade-visual, pessoa]
 ---
 
@@ -15,13 +15,17 @@ tags: [guia-de-marca, identidade-visual, pessoa]
 
 > *A nova casa da literatura.* · Literatura contemporânea · [pessoaeditora.com.br](https://pessoaeditora.com.br)
 
-<img src="png/pessoa-simbolo-cor-512.png" width="160" alt="Pessôa Editora">
+<img src="png/pessoa-wordmark-cor-1200.png" width="220" alt="Pessôa Editora">
 
 ## 1. A marca
-Monograma "P" com travessão, derivado do acento circunflexo de Pessôa. O wordmark completo existe só em PNG (`ID_PESSOA-*.png`) e no .ai — falta o SVG do wordmark.
+Wordmark "PESSÔA" em grotesca condensada; o símbolo é o "ô" do nome: um o alongado com uma barra horizontal no lugar do circunflexo. Não é um "P". A assinatura "PESSÔA EDITORA" está suspensa por decisão do designer.
 
-- **Versões**: símbolo
-- **Master**: `svg/pessoa-simbolo-cor.svg` (vetor limpo, sem fundo, recortado a partir de `Assets/logo-pessoab.svg`)
+- **Versões aprovadas (validação 2026-11-30)**
+  - **Oficial**: Wordmark "PESSÔA" → `svg/pessoa-wordmark-cor.svg`
+  - Variação: "ô" de PESSÔA (o com a barra do circunflexo) → `svg/pessoa-simbolo-cor.svg`
+  - Variação: Tag "PESSÔA" em caixa (cor, negativo e rosa) → `svg/pessoa-tag-cor.svg`
+
+- **Fonte do logotipo**: Barlow Condensed SemiBold — *confirmada* (comparação: 88%; P, E, S e A coincidem; o "ô" é desenhado)
 - **Teste visual**: abra `teste-de-uso.html` no navegador (escada de tamanhos, teste de pixel 16/32 px, fundos, 1 cor, contextos)
 
 ## 2. Cores oficiais
@@ -37,7 +41,7 @@ Monograma "P" com travessão, derivado do acento circunflexo de Pessôa. O wordm
 
 ## 3. Tipografia de apoio
 - **Títulos**: Barlow · **Texto**: Work Sans
-- Fonte: levantamento do site oficial em 2026-11-05. Não substituem a marca — nunca redigite o logotipo com elas.
+- Fonte: levantamento do site oficial em 2026-11-30. Não substituem a marca — nunca redigite o logotipo com elas.
 - Capas e miolo seguem o projeto gráfico de cada livro (ver `PRODUCT_SPEC.md`).
 
 ## 4. Área de proteção e tamanho mínimo
@@ -56,6 +60,13 @@ Monograma "P" com travessão, derivado do acento circunflexo de Pessôa. O wordm
 | `svg/pessoa-simbolo-mono-f73c93.svg` | monocromático na cor #F73C93 |
 | `svg/pessoa-simbolo-square.svg` | quadrado com respiro (avatar / redes) |
 | `svg/pessoa-simbolo-white.svg` | branco 1 cor (fundos escuros) |
+| `svg/pessoa-tag-cor.svg` | cor oficial (master) |
+| `svg/pessoa-tag-negativo.svg` |  |
+| `svg/pessoa-tag-rosa.svg` |  |
+| `svg/pessoa-wordmark-black.svg` | preto 1 cor |
+| `svg/pessoa-wordmark-cor.svg` | cor oficial (master) |
+| `svg/pessoa-wordmark-mono-f73c93.svg` | monocromático na cor #F73C93 |
+| `svg/pessoa-wordmark-white.svg` | branco 1 cor (fundos escuros) |
 | `png/*-512.png`, `png/*-2048.png` | mesmas versões em PNG transparente (lockups: 1200 e 3000 px de largura) |
 | `web/` | `favicon.ico` (16/32/48), `favicon.svg`, `apple-touch-icon.png`, `icon-192/512.png`, `maskable-512.png`, `site.webmanifest`, `head-snippet.html` (colar no `<head>` do site) |
 
@@ -66,4 +77,4 @@ Não distorcer · não recolorir fora da paleta · não girar · não aplicar so
 Auditoria da skill sem alertas relevantes.
 
 ---
-*Gerado em 2026-11-05 com a skill logo-design (kaankiziltug/logo-design-skill) a partir das marcas existentes — nenhuma marca foi redesenhada. Ver o [README](../README.md).*
+*Gerado em 2026-11-30 com a skill logo-design (kaankiziltug/logo-design-skill) a partir das marcas existentes — nenhuma marca foi redesenhada. Ver o [README](../README.md).*

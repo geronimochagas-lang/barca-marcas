@@ -6,8 +6,8 @@ url: "https://www.realpolitiklivros.com.br"
 tagline: "A política como ela é."
 cor_primaria: "#000000"
 fontes_web: ["EB Garamond", "Archivo"]
-data: 2026-11-05
-fonte_da_verdade: "Cores aprovadas pelo usuário em 2026-11-05 a partir do cruzamento arquivo do logo × PRODUCT_SPEC × card barca.cc × site do selo"
+data: 2026-11-30
+fonte_da_verdade: "Cores aprovadas pelo usuário em 2026-11-30 a partir do cruzamento arquivo do logo × PRODUCT_SPEC × card barca.cc × site do selo"
 tags: [guia-de-marca, identidade-visual, realpolitik]
 ---
 
@@ -15,13 +15,16 @@ tags: [guia-de-marca, identidade-visual, realpolitik]
 
 > *A política como ela é.* · Política · [www.realpolitiklivros.com.br](https://www.realpolitiklivros.com.br)
 
-<img src="png/realpolitik-simbolo-cor-512.png" width="160" alt="Realpolitik">
+<img src="png/realpolitik-horizontal-cor-1200.png" width="220" alt="Realpolitik">
 
 ## 1. A marca
 Torre de xadrez geométrica. Funciona perfeitamente a 16 px; é a marca mais robusta do ecossistema.
 
-- **Versões**: símbolo
-- **Master**: `svg/realpolitik-simbolo-cor.svg` (vetor limpo, sem fundo, recortado a partir de `Assets/logo-realpolitik.svg`)
+- **Versões aprovadas (validação 2026-11-30)**
+  - **Oficial**: Torre + "REALPOLITIK" em caixa → `svg/realpolitik-horizontal-cor.svg`
+  - Variação: Torre sem texto → `svg/realpolitik-simbolo-cor.svg`
+
+- **Fonte do logotipo**: grotesca geométrica larga (semelhante à Montserrat SemiBold) — *a confirmar* (comparação inconclusiva: 80%)
 - **Teste visual**: abra `teste-de-uso.html` no navegador (escada de tamanhos, teste de pixel 16/32 px, fundos, 1 cor, contextos)
 
 ## 2. Cores oficiais
@@ -37,7 +40,7 @@ Torre de xadrez geométrica. Funciona perfeitamente a 16 px; é a marca mais rob
 
 ## 3. Tipografia de apoio
 - **Títulos**: EB Garamond · **Texto**: Archivo
-- Fonte: levantamento do site oficial em 2026-11-05. Não substituem a marca — nunca redigite o logotipo com elas.
+- Fonte: levantamento do site oficial em 2026-11-30. Não substituem a marca — nunca redigite o logotipo com elas.
 - Capas e miolo seguem o projeto gráfico de cada livro (ver `PRODUCT_SPEC.md`).
 
 ## 4. Área de proteção e tamanho mínimo
@@ -48,6 +51,10 @@ Torre de xadrez geométrica. Funciona perfeitamente a 16 px; é a marca mais rob
 ## 5. Arquivos do kit
 | Arquivo | Para quê |
 |---|---|
+| `svg/realpolitik-horizontal-black.svg` | preto 1 cor |
+| `svg/realpolitik-horizontal-cor.svg` | cor oficial (master) |
+| `svg/realpolitik-horizontal-mono-000000.svg` | monocromático na cor #000000 |
+| `svg/realpolitik-horizontal-white.svg` | branco 1 cor (fundos escuros) |
 | `svg/realpolitik-simbolo-app-icon.svg` | ícone de app (marca sobre a cor) |
 | `svg/realpolitik-simbolo-black.svg` | preto 1 cor |
 | `svg/realpolitik-simbolo-cor.svg` | cor oficial (master) |
@@ -64,4 +71,4 @@ Não distorcer · não recolorir fora da paleta · não girar · não aplicar so
 Auditoria da skill sem alertas relevantes.
 
 ---
-*Gerado em 2026-11-05 com a skill logo-design (kaankiziltug/logo-design-skill) a partir das marcas existentes — nenhuma marca foi redesenhada. Ver o [README](../README.md).*
+*Gerado em 2026-11-30 com a skill logo-design (kaankiziltug/logo-design-skill) a partir das marcas existentes — nenhuma marca foi redesenhada. Ver o [README](../README.md).*

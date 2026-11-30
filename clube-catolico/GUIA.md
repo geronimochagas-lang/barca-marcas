@@ -6,8 +6,8 @@ url: "https://clubecatolico.com"
 tagline: "Para quem ama a verdade."
 cor_primaria: "#053B72"
 fontes_web: ["Faculty Glyphic", "Work Sans"]
-data: 2026-11-05
-fonte_da_verdade: "Cores aprovadas pelo usuário em 2026-11-05 a partir do cruzamento arquivo do logo × PRODUCT_SPEC × card barca.cc × site do selo"
+data: 2026-11-30
+fonte_da_verdade: "Cores aprovadas pelo usuário em 2026-11-30 a partir do cruzamento arquivo do logo × PRODUCT_SPEC × card barca.cc × site do selo"
 tags: [guia-de-marca, identidade-visual, clube-catolico]
 ---
 
@@ -15,13 +15,17 @@ tags: [guia-de-marca, identidade-visual, clube-catolico]
 
 > *Para quem ama a verdade.* · Catolicismo · [clubecatolico.com](https://clubecatolico.com)
 
-<img src="png/clube-catolico-simbolo-cor-512.png" width="160" alt="Clube Católico">
+<img src="png/clube-catolico-simbolo-cor-512.png" width="220" alt="Clube Católico">
 
 ## 1. A marca
 Selo circular com a Cruz de Jerusalém e a inscrição S·I·C·E·I·T. O texto do anel desaparece abaixo de 48 px: abaixo disso use o corte pequeno (`clube-catolico-simbolo-pequeno.svg`, só a cruz).
 
-- **Versões**: símbolo · corte pequeno
-- **Master**: `svg/clube-catolico-simbolo-cor.svg` (vetor limpo, sem fundo, recortado a partir de `Visual ID/Catolico_Completo_Asset 1.svg`)
+- **Versões aprovadas (validação 2026-11-30)**
+  - **Oficial**: Selo Cruz de Jerusalém "CLUBE CATÓLICO · S·I·C·E·I·T" → `svg/clube-catolico-simbolo-cor.svg`
+  - Variação: Cruz em anel, sem texto → `svg/clube-catolico-cruz-anel-cor.svg`
+  - Variação: Cruz sem anel → `svg/clube-catolico-simbolo-pequeno-cor.svg`
+
+- **Fonte do logotipo**: Adelon — *confirmada* (fonte embutida no CatLogo260309.ai)
 - **Teste visual**: abra `teste-de-uso.html` no navegador (escada de tamanhos, teste de pixel 16/32 px, fundos, 1 cor, contextos)
 
 ## 2. Cores oficiais
@@ -37,7 +41,7 @@ Selo circular com a Cruz de Jerusalém e a inscrição S·I·C·E·I·T. O texto
 
 ## 3. Tipografia de apoio
 - **Títulos**: Faculty Glyphic · **Texto**: Work Sans
-- Fonte: levantamento do site oficial em 2026-11-05. Não substituem a marca — nunca redigite o logotipo com elas.
+- Fonte: levantamento do site oficial em 2026-11-30. Não substituem a marca — nunca redigite o logotipo com elas.
 - Capas e miolo seguem o projeto gráfico de cada livro (ver `PRODUCT_SPEC.md`).
 
 ## 4. Área de proteção e tamanho mínimo
@@ -48,6 +52,10 @@ Selo circular com a Cruz de Jerusalém e a inscrição S·I·C·E·I·T. O texto
 ## 5. Arquivos do kit
 | Arquivo | Para quê |
 |---|---|
+| `svg/clube-catolico-cruz-anel-black.svg` | preto 1 cor |
+| `svg/clube-catolico-cruz-anel-cor.svg` | cor oficial (master) |
+| `svg/clube-catolico-cruz-anel-mono-053b72.svg` | monocromático na cor #053B72 |
+| `svg/clube-catolico-cruz-anel-white.svg` | branco 1 cor (fundos escuros) |
 | `svg/clube-catolico-simbolo-app-icon.svg` | ícone de app (marca sobre a cor) |
 | `svg/clube-catolico-simbolo-black.svg` | preto 1 cor |
 | `svg/clube-catolico-simbolo-cor.svg` | cor oficial (master) |
@@ -66,4 +74,4 @@ Não distorcer · não recolorir fora da paleta · não girar · não aplicar so
 Auditoria: 820 pontos — esperado em selo com texto em anel; o corte pequeno resolve o uso em tamanhos pequenos.
 
 ---
-*Gerado em 2026-11-05 com a skill logo-design (kaankiziltug/logo-design-skill) a partir das marcas existentes — nenhuma marca foi redesenhada. Ver o [README](../README.md).*
+*Gerado em 2026-11-30 com a skill logo-design (kaankiziltug/logo-design-skill) a partir das marcas existentes — nenhuma marca foi redesenhada. Ver o [README](../README.md).*

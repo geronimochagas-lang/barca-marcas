@@ -6,8 +6,8 @@ url: "https://ocirculojuridico.com.br"
 tagline: "Fazendo o Direito pensar de novo."
 cor_primaria: "#000042"
 fontes_web: ["Marcellus", "Merriweather Sans"]
-data: 2026-11-05
-fonte_da_verdade: "Cores aprovadas pelo usuário em 2026-11-05 a partir do cruzamento arquivo do logo × PRODUCT_SPEC × card barca.cc × site do selo"
+data: 2026-11-30
+fonte_da_verdade: "Cores aprovadas pelo usuário em 2026-11-30 a partir do cruzamento arquivo do logo × PRODUCT_SPEC × card barca.cc × site do selo"
 tags: [guia-de-marca, identidade-visual, circulo-juridico]
 ---
 
@@ -15,13 +15,17 @@ tags: [guia-de-marca, identidade-visual, circulo-juridico]
 
 > *Fazendo o Direito pensar de novo.* · Direito · [ocirculojuridico.com.br](https://ocirculojuridico.com.br)
 
-<img src="png/circulo-juridico-simbolo-cor-512.png" width="160" alt="Círculo Jurídico">
+<img src="png/circulo-juridico-selo-cor-1200.png" width="220" alt="Círculo Jurídico">
 
 ## 1. A marca
 Brasão com coroa, espada e arcada romana em traço dourado sobre azul noturno. Traço fino: mínimo 40 px de altura na tela.
 
-- **Versões**: símbolo
-- **Master**: `svg/circulo-juridico-simbolo-cor.svg` (vetor limpo, sem fundo, recortado a partir de `Assets/logo-juridico.svg`)
+- **Versões aprovadas (validação 2026-11-30)**
+  - **Oficial**: Selo circular "CÍRCULO · JURÍDICO · MMXXV" → `svg/circulo-juridico-selo-cor.svg`
+  - Variação: Brasão + "CÍRCULO JURÍDICO · MMXXV" → `svg/circulo-juridico-vertical-cor.svg`
+  - Variação: Brasão sem texto → `svg/circulo-juridico-simbolo-cor.svg`
+
+- **Fonte do logotipo**: semelhante à Marcellus — *a confirmar* (comparação: J e R diferem; não é a Marcellus pura)
 - **Teste visual**: abra `teste-de-uso.html` no navegador (escada de tamanhos, teste de pixel 16/32 px, fundos, 1 cor, contextos)
 
 ## 2. Cores oficiais
@@ -37,7 +41,7 @@ Brasão com coroa, espada e arcada romana em traço dourado sobre azul noturno. 
 
 ## 3. Tipografia de apoio
 - **Títulos**: Marcellus · **Texto**: Merriweather Sans
-- Fonte: levantamento do site oficial em 2026-11-05. Não substituem a marca — nunca redigite o logotipo com elas.
+- Fonte: levantamento do site oficial em 2026-11-30. Não substituem a marca — nunca redigite o logotipo com elas.
 - Capas e miolo seguem o projeto gráfico de cada livro (ver `PRODUCT_SPEC.md`).
 
 ## 4. Área de proteção e tamanho mínimo
@@ -48,12 +52,20 @@ Brasão com coroa, espada e arcada romana em traço dourado sobre azul noturno. 
 ## 5. Arquivos do kit
 | Arquivo | Para quê |
 |---|---|
+| `svg/circulo-juridico-selo-black.svg` | preto 1 cor |
+| `svg/circulo-juridico-selo-cor.svg` | cor oficial (master) |
+| `svg/circulo-juridico-selo-mono-000042.svg` | monocromático na cor #000042 |
+| `svg/circulo-juridico-selo-white.svg` | branco 1 cor (fundos escuros) |
 | `svg/circulo-juridico-simbolo-app-icon.svg` | ícone de app (marca sobre a cor) |
 | `svg/circulo-juridico-simbolo-black.svg` | preto 1 cor |
 | `svg/circulo-juridico-simbolo-cor.svg` | cor oficial (master) |
 | `svg/circulo-juridico-simbolo-favicon.svg` | favicon |
 | `svg/circulo-juridico-simbolo-square.svg` | quadrado com respiro (avatar / redes) |
 | `svg/circulo-juridico-simbolo-white.svg` | branco 1 cor (fundos escuros) |
+| `svg/circulo-juridico-vertical-black.svg` | preto 1 cor |
+| `svg/circulo-juridico-vertical-cor.svg` | cor oficial (master) |
+| `svg/circulo-juridico-vertical-mono-000042.svg` | monocromático na cor #000042 |
+| `svg/circulo-juridico-vertical-white.svg` | branco 1 cor (fundos escuros) |
 | `png/*-512.png`, `png/*-2048.png` | mesmas versões em PNG transparente (lockups: 1200 e 3000 px de largura) |
 | `web/` | `favicon.ico` (16/32/48), `favicon.svg`, `apple-touch-icon.png`, `icon-192/512.png`, `maskable-512.png`, `site.webmanifest`, `head-snippet.html` (colar no `<head>` do site) |
 
@@ -64,4 +76,4 @@ Não distorcer · não recolorir fora da paleta · não girar · não aplicar so
 Auditoria da skill: 11 arestas 0,3–3° fora do ângulo limpo (provável herança do traçado manual). Não afeta o uso; corrigir se o brasão for redesenhado.
 
 ---
-*Gerado em 2026-11-05 com a skill logo-design (kaankiziltug/logo-design-skill) a partir das marcas existentes — nenhuma marca foi redesenhada. Ver o [README](../README.md).*
+*Gerado em 2026-11-30 com a skill logo-design (kaankiziltug/logo-design-skill) a partir das marcas existentes — nenhuma marca foi redesenhada. Ver o [README](../README.md).*

@@ -6,8 +6,8 @@ url: "https://www.cartasdomundo.com.br"
 tagline: "Cada envelope, uma viagem."
 cor_primaria: "#0139A9"
 fontes_web: ["General Sans", "Parkinsans"]
-data: 2026-11-05
-fonte_da_verdade: "Cores aprovadas pelo usuário em 2026-11-05 a partir do cruzamento arquivo do logo × PRODUCT_SPEC × card barca.cc × site do selo"
+data: 2026-11-30
+fonte_da_verdade: "Cores aprovadas pelo usuário em 2026-11-30 a partir do cruzamento arquivo do logo × PRODUCT_SPEC × card barca.cc × site do selo"
 tags: [guia-de-marca, identidade-visual, cartas-do-mundo]
 ---
 
@@ -15,13 +15,16 @@ tags: [guia-de-marca, identidade-visual, cartas-do-mundo]
 
 > *Cada envelope, uma viagem.* · Cartas de viagem · [www.cartasdomundo.com.br](https://www.cartasdomundo.com.br)
 
-<img src="png/cartas-do-mundo-simbolo-cor-512.png" width="160" alt="Cartas do Mundo">
+<img src="png/cartas-do-mundo-simbolo-cor-512.png" width="220" alt="Cartas do Mundo">
 
 ## 1. A marca
 Selo postal circular com globo e envelope. O texto do anel some abaixo de 48 px: abaixo disso use o corte pequeno (`cartas-do-mundo-simbolo-pequeno.svg`, só o globo).
 
-- **Versões**: símbolo · corte pequeno
-- **Master**: `svg/cartas-do-mundo-simbolo-cor.svg` (vetor limpo, sem fundo, recortado a partir de `Assets/logo-cartas.svg`)
+- **Versões aprovadas (validação 2026-11-30)**
+  - **Oficial**: Selo postal "CARTAS DO MUNDO" → `svg/cartas-do-mundo-simbolo-cor.svg`
+  - Variação: Globo sem texto → `svg/cartas-do-mundo-simbolo-pequeno-cor.svg`
+
+- **Fonte do logotipo**: geométrica pesada (próxima da Poppins ExtraBold / Parkinsans) — *a confirmar* (comparação inconclusiva: 87%)
 - **Teste visual**: abra `teste-de-uso.html` no navegador (escada de tamanhos, teste de pixel 16/32 px, fundos, 1 cor, contextos)
 
 ## 2. Cores oficiais
@@ -37,7 +40,7 @@ Selo postal circular com globo e envelope. O texto do anel some abaixo de 48 px:
 
 ## 3. Tipografia de apoio
 - **Títulos**: General Sans · **Texto**: Parkinsans
-- Fonte: levantamento do site oficial em 2026-11-05. Não substituem a marca — nunca redigite o logotipo com elas.
+- Fonte: levantamento do site oficial em 2026-11-30. Não substituem a marca — nunca redigite o logotipo com elas.
 - Capas e miolo seguem o projeto gráfico de cada livro (ver `PRODUCT_SPEC.md`).
 
 ## 4. Área de proteção e tamanho mínimo
@@ -66,4 +69,4 @@ Não distorcer · não recolorir fora da paleta · não girar · não aplicar so
 Auditoria: 473 pontos e 13 arestas levemente fora de esquadro — esperado em selo com texto em anel; o corte pequeno resolve.
 
 ---
-*Gerado em 2026-11-05 com a skill logo-design (kaankiziltug/logo-design-skill) a partir das marcas existentes — nenhuma marca foi redesenhada. Ver o [README](../README.md).*
+*Gerado em 2026-11-30 com a skill logo-design (kaankiziltug/logo-design-skill) a partir das marcas existentes — nenhuma marca foi redesenhada. Ver o [README](../README.md).*
