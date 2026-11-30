@@ -54,7 +54,7 @@ Duas famílias convivem: as do site (digital) e as editoriais (impresso, peças 
 | Texto | **Arno Pro** (Robert Slimbach / Adobe) | Regular, Semibold, Bold + itálicos, em 5 tamanhos ópticos | Texto corrido, citações, legendas. Escolha o tamanho óptico pelo corpo: **Caption** 6–8 pt · **SmText** 8,5–11 pt · Regular 11–14 pt · **Subhead** 14–24 pt · **Display** acima de 24 pt (inclui Light Display). |
 
 - Combinação base: título em Alverata Semibold + texto em Arno Pro Regular/SmText, em `#111111` sobre `#F5F2EB`.
-- Arquivos: `fontes/Alverata/*.otf` · `fontes/Arno Pro/desktop/*.ttf` · `fontes/Arno Pro/web/` (woff2/woff + `stylesheet.css`, família `ArnoPro`).
+- Arquivos: ficam na pasta interna IDENTIDADES (fora deste repositório público, por causa da licença).
 - Capas e miolo dos livros seguem o projeto gráfico de cada livro (ver `PRODUCT_SPEC.md`).
 
 **Pendências das fontes editoriais**
@@ -86,7 +86,7 @@ Duas famílias convivem: as do site (digital) e as editoriais (impresso, peças 
 | `svg/timeless-simbolo-white.svg` | branco 1 cor (fundos escuros) |
 | `png/*-512.png`, `png/*-2048.png` | mesmas versões em PNG transparente (lockups: 1200 e 3000 px de largura) |
 | `web/` | `favicon.ico` (16/32/48), `favicon.svg`, `apple-touch-icon.png`, `icon-192/512.png`, `maskable-512.png`, `site.webmanifest`, `head-snippet.html` (colar no `<head>` do site) |
-| `fontes/` | Alverata (OTF) e Arno Pro (TTF desktop + woff2/woff web) — fontes editoriais, uso interno até confirmar licença |
+
 
 ## 6. Não fazer
 Não distorcer · não recolorir fora da paleta · não girar · não aplicar sombra, contorno, degradê ou brilho metálico (os acabamentos são impressos, sem foil — regra do cliente) · não reorganizar as partes do lockup · não aplicar sobre fundo poluído sem caixa de cor · não redigitar o nome com outra fonte · não misturar Alverata Informal e Irregular na mesma peça · não usar Arno Pro Caption/SmText em títulos nem Display em texto miúdo.
