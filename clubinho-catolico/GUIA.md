@@ -25,7 +25,7 @@ Auréola sobre dois "C" entrelaçados com asas; versão empilhada com "clubinho 
   - Variação: Auréola + CC com asas → `svg/clubinho-catolico-simbolo-cor.svg`
   - Variação: Badge circular azul → `svg/clubinho-catolico-badge-cor.svg`
 
-- **Fonte do logotipo**: Decoy Bold — *confirmada* (anotada no arquivo e embutida no catolico-D03.ai)
+- **Fonte do logotipo**: Decoy Bold — *confirmada* (anotada no arquivo e embutida no clubinho-catolico-D03.ai)
 - **Teste visual**: abra `teste-de-uso.html` no navegador (escada de tamanhos, teste de pixel 16/32 px, fundos, 1 cor, contextos)
 
 ## 2. Cores oficiais
