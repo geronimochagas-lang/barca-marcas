@@ -18,17 +18,17 @@ tags: [guia-de-marca, identidade-visual, psicologia]
 <img src="png/psicologia-simbolo-cor-512.png" width="220" alt="Clube de Psicologia">
 
 ## 1. A marca
-Selo circular com a flor-psi (ψ) ao centro, em duas versões: o anel em traço (oficial) e o selo cheio (`psicologia-selo`), um disco na cor com letras e flor vazadas, enviado pelo time. A fonte da marca é a Forevs Black (OH no Type). Os lockups horizontal e vertical e o selo "MUNDUS MENTIS" foram descartados em 2026-11-30. O texto do anel desaparece abaixo de 48 px: abaixo disso use a flor sozinha (`psicologia-simbolo-pequeno.svg`).
+Selo circular com a flor-psi (ψ) ao centro, em duas versões: o anel em traço (oficial) e o selo cheio (`psicologia-selo`), um disco na cor com letras e flor vazadas, enviado pelo time. A fonte da marca é a Forevs (OH no Type): Black no selo e Bold nos lockups horizontal e vertical, refeitos em 2026-11-30. O selo "MUNDUS MENTIS" foi descartado. O texto do anel desaparece abaixo de 48 px: abaixo disso use a flor sozinha (`psicologia-simbolo-pequeno.svg`).
 
 - **Versões aprovadas (validação 2026-11-30)**
   - **Oficial**: Selo "CLUBE · DE PSICOLOGIA" → `svg/psicologia-simbolo-cor.svg`
   - Variação: Selo cheio: disco na cor com letras e flor vazadas (arquivo do time) → `svg/psicologia-selo-cor.svg`
+  - Variação: Flor + "CLUBE DE / PSICOLOGIA" horizontal (Forevs Bold) → `svg/psicologia-horizontal-cor.svg`
+  - Variação: Flor + "CLUBE DE / PSICOLOGIA" vertical (Forevs Bold) → `svg/psicologia-vertical-cor.svg`
   - Variação: Flor-psi sem texto → `svg/psicologia-simbolo-pequeno-cor.svg`
-  - Descartado: `psicologia-horizontal`
-  - Descartado: `psicologia-vertical`
   - Descartado: `psicologia-mundus`
 
-- **Fonte do logotipo**: Forevs Black (OH no Type) — *confirmada* (arquivo enviado pelo time; coincide letra a letra com o selo oficial)
+- **Fonte do logotipo**: Forevs (OH no Type): Black no selo, Bold nos lockups — *confirmada* (arquivos enviados pelo time; a Black coincide letra a letra com o selo oficial)
 - **Teste visual**: abra `teste-de-uso.html` no navegador (escada de tamanhos, teste de pixel 16/32 px, fundos, 1 cor, contextos)
 
 ## 2. Cores oficiais
@@ -55,6 +55,10 @@ Selo circular com a flor-psi (ψ) ao centro, em duas versões: o anel em traço 
 ## 5. Arquivos do kit
 | Arquivo | Para quê |
 |---|---|
+| `svg/psicologia-horizontal-black.svg` | preto 1 cor |
+| `svg/psicologia-horizontal-cor.svg` | cor oficial (master) |
+| `svg/psicologia-horizontal-mono-004867.svg` | monocromático na cor #004867 |
+| `svg/psicologia-horizontal-white.svg` | branco 1 cor (fundos escuros) |
 | `svg/psicologia-selo-black.svg` | preto 1 cor |
 | `svg/psicologia-selo-cor.svg` | cor oficial (master) |
 | `svg/psicologia-selo-mono-ba584a.svg` | monocromático na cor #BA584A |
@@ -69,6 +73,10 @@ Selo circular com a flor-psi (ψ) ao centro, em duas versões: o anel em traço 
 | `svg/psicologia-simbolo-pequeno.svg` | corte para tamanhos pequenos |
 | `svg/psicologia-simbolo-square.svg` | quadrado com respiro (avatar / redes) |
 | `svg/psicologia-simbolo-white.svg` | branco 1 cor (fundos escuros) |
+| `svg/psicologia-vertical-black.svg` | preto 1 cor |
+| `svg/psicologia-vertical-cor.svg` | cor oficial (master) |
+| `svg/psicologia-vertical-mono-004867.svg` | monocromático na cor #004867 |
+| `svg/psicologia-vertical-white.svg` | branco 1 cor (fundos escuros) |
 | `png/*-512.png`, `png/*-2048.png` | mesmas versões em PNG transparente (lockups: 1200 e 3000 px de largura) |
 | `web/` | `favicon.ico` (16/32/48), `favicon.svg`, `apple-touch-icon.png`, `icon-192/512.png`, `maskable-512.png`, `site.webmanifest`, `head-snippet.html` (colar no `<head>` do site) |
 
