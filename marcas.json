@@ -652,9 +652,9 @@
     "texto": "DM Sans"
    },
    "fonte_logo": {
-    "nome": "Forevs (OH no Type)",
+    "nome": "Forevs Black (OH no Type)",
     "status": "confirmada",
-    "como": "informada pelo time em 2026-11-30 e conferida no desenho (U com haste); o selo usa um peso mais pesado que o Regular"
+    "como": "arquivo enviado pelo time; coincide letra a letra com o selo oficial"
    },
    "logo_oficial": {
     "descricao": "Selo \"CLUBE · DE PSICOLOGIA\"",
@@ -663,15 +663,15 @@
    },
    "variacoes": [
     {
-     "descricao": "Flor + \"CLUBE DE / PSICOLOGIA\" horizontal (refeito com as letras do selo)",
+     "descricao": "Flor + \"CLUBE DE / PSICOLOGIA\" horizontal (refeito em Forevs Black)",
      "svg": "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/psicologia/svg/psicologia-horizontal-cor.svg"
     },
     {
-     "descricao": "Flor + \"CLUBE DE / PSICOLOGIA\" vertical (refeito com as letras do selo)",
+     "descricao": "Flor + \"CLUBE DE / PSICOLOGIA\" vertical (refeito em Forevs Black)",
      "svg": "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/psicologia/svg/psicologia-vertical-cor.svg"
     },
     {
-     "descricao": "Selo \"CLUBE DE PSICOLOGIA · MUNDUS MENTIS\" (refeito em Forevs Regular)",
+     "descricao": "Selo \"CLUBE DE PSICOLOGIA · MUNDUS MENTIS\" (refeito em Forevs Black)",
      "svg": "https://raw.githubusercontent.com/geronimochagas-lang/barca-marcas/main/psicologia/svg/psicologia-mundus-cor.svg"
     },
     {

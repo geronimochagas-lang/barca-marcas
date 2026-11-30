@@ -18,16 +18,16 @@ tags: [guia-de-marca, identidade-visual, psicologia]
 <img src="png/psicologia-simbolo-cor-512.png" width="220" alt="Clube de Psicologia">
 
 ## 1. A marca
-Selo circular com a flor-psi (ψ) ao centro. A fonte da marca é a Forevs (OH no Type). Os lockups horizontal e vertical foram refeitos em 2026-11-30 com as letras do próprio selo, e o selo "MUNDUS MENTIS" foi refeito em Forevs Regular. O texto do anel desaparece abaixo de 48 px: abaixo disso use a flor sozinha (`psicologia-simbolo-pequeno.svg`).
+Selo circular com a flor-psi (ψ) ao centro. A fonte da marca é a Forevs Black (OH no Type), a mesma do selo. Os lockups horizontal e vertical e o selo "MUNDUS MENTIS" foram refeitos em Forevs Black em 2026-11-30. O texto do anel desaparece abaixo de 48 px: abaixo disso use a flor sozinha (`psicologia-simbolo-pequeno.svg`).
 
 - **Versões aprovadas (validação 2026-11-30)**
   - **Oficial**: Selo "CLUBE · DE PSICOLOGIA" → `svg/psicologia-simbolo-cor.svg`
-  - Variação: Flor + "CLUBE DE / PSICOLOGIA" horizontal (refeito com as letras do selo) → `svg/psicologia-horizontal-cor.svg`
-  - Variação: Flor + "CLUBE DE / PSICOLOGIA" vertical (refeito com as letras do selo) → `svg/psicologia-vertical-cor.svg`
-  - Variação: Selo "CLUBE DE PSICOLOGIA · MUNDUS MENTIS" (refeito em Forevs Regular) → `svg/psicologia-mundus-cor.svg`
+  - Variação: Flor + "CLUBE DE / PSICOLOGIA" horizontal (refeito em Forevs Black) → `svg/psicologia-horizontal-cor.svg`
+  - Variação: Flor + "CLUBE DE / PSICOLOGIA" vertical (refeito em Forevs Black) → `svg/psicologia-vertical-cor.svg`
+  - Variação: Selo "CLUBE DE PSICOLOGIA · MUNDUS MENTIS" (refeito em Forevs Black) → `svg/psicologia-mundus-cor.svg`
   - Variação: Flor-psi sem texto → `svg/psicologia-simbolo-pequeno-cor.svg`
 
-- **Fonte do logotipo**: Forevs (OH no Type) — *confirmada* (informada pelo time em 2026-11-30 e conferida no desenho (U com haste); o selo usa um peso mais pesado que o Regular)
+- **Fonte do logotipo**: Forevs Black (OH no Type) — *confirmada* (arquivo enviado pelo time; coincide letra a letra com o selo oficial)
 - **Teste visual**: abra `teste-de-uso.html` no navegador (escada de tamanhos, teste de pixel 16/32 px, fundos, 1 cor, contextos)
 
 ## 2. Cores oficiais
